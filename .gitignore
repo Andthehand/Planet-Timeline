@@ -1,0 +1,7 @@
+/out/
+/build/
+/CMakeUserPresets.json
+/compile_commands.json
+/.vs/
+*.user
+/imgui.ini
