@@ -13,10 +13,10 @@ public:
 	void Update(float forwardInput, float rightInput, float pitchInput, float deltaSeconds) {
 		// Updated controls
 		constexpr float zoomSpeed = 1.0f;
-		m_Radius -= pitchInput * zoomSpeed * deltaSeconds;
+		m_ZoomRadius -= pitchInput * zoomSpeed * deltaSeconds;
 		m_Yaw += std::remainder(-rightInput * zoomSpeed * deltaSeconds, glm::two_pi<float>());
 		m_Pitch = std::clamp(m_Pitch - forwardInput * zoomSpeed * deltaSeconds, -glm::radians(89.0f), glm::radians(89.0f));
-		m_Position = -Forward() * m_Radius;
+		m_Position = -Forward() * m_ZoomRadius;
 	}
 
 	glm::mat4 ViewProjection(float aspectRatio) const {
@@ -34,7 +34,7 @@ private:
 	}
 
 	glm::vec3 m_Position{0.0f, 0.0f, 3.0f};
-	float m_Radius = 3.0f;
+	float m_ZoomRadius = 3.0f;
 	float m_Yaw = 0.0f;
 	float m_Pitch = 0.0f;
 };
