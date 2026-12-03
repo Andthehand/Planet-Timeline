@@ -7,12 +7,17 @@
 
 #define STB_IMAGE_IMPLEMENTATION
 #define STBI_ONLY_JPEG
+#define STBI_ONLY_PNG
 #include <stb_image.h>
 
 #include <algorithm>
+#include <array>
+#include <charconv>
 #include <cmath>
 #include <filesystem>
+#include <fstream>
 #include <iostream>
+#include <utility>
 
 using namespace RealRHI;
 Renderer::~Renderer() {
@@ -60,8 +65,9 @@ bool Renderer::Initialize(RealRHI::DebugCallback debugCallback) {
 	m_TransientResources = std::make_unique<TransientResourcePool>(*m_Device);
 
 	const auto images = std::filesystem::path(basePath) / "images";
-	if (!LoadTexture(images / "World Height.jpg", false, m_Heightmap) ||
-		!LoadTexture(images / "Earth Topo.jpg", true, m_ColorMap) ||
+	if (!LoadTexture(images / "World Height.jpg", TextureFormat::R8_UNorm, m_Heightmap) ||
+		!LoadTexture(images / "Earth Topo.jpg", TextureFormat::RGBA8_SRGB, m_ColorMap) ||
+		!LoadPoliticalMap(images) ||
 		m_Device->CreateSampler({
 			.addressU = SamplerAddressMode::Repeat,
 			.addressV = SamplerAddressMode::ClampToEdge
@@ -69,7 +75,7 @@ bool Renderer::Initialize(RealRHI::DebugCallback debugCallback) {
 		return false;
 	}
 
-	Mesh mesh = CreateSpherifiedCube(256);
+	Mesh mesh = CreateSpherifiedCube(2048);
 	m_Device->CreateBuffer({
 		.size = mesh.vertices.size() * sizeof(mesh.vertices[0]),
 		.usage = BufferUsage::Vertex,
@@ -92,6 +98,20 @@ bool Renderer::Initialize(RealRHI::DebugCallback debugCallback) {
 
 void Renderer::ProcessEvent(const SDL_Event& event) {
 	m_ImGui.ProcessEvent(event);
+	if (event.type != SDL_EVENT_MOUSE_BUTTON_DOWN || event.button.button != SDL_BUTTON_LEFT ||
+		ImGui::GetIO().WantCaptureMouse) {
+		return;
+	}
+
+	uint32_t width = 0;
+	uint32_t height = 0;
+	if (m_Window->GetSize(width, height) == Result::Success &&
+		event.button.x >= 0.0f && event.button.x < static_cast<float>(width) &&
+		event.button.y >= 0.0f && event.button.y < static_cast<float>(height)) {
+		// SDL window coordinates can differ from the framebuffer size on high-DPI displays.
+		m_PendingClick = glm::vec2(event.button.x / static_cast<float>(width),
+			event.button.y / static_cast<float>(height));
+	}
 }
 
 void Renderer::Update(float deltaSeconds) {
@@ -134,9 +154,22 @@ void Renderer::DrawImGui() {
 	m_ImGui.NewFrame();
 	ImGui::NewFrame();
 	ImGui::SetNextWindowPos({ 16, 16 }, ImGuiCond_FirstUseEver);
-	ImGui::SetNextWindowSize({ 350, 160 }, ImGuiCond_FirstUseEver);
+	ImGui::SetNextWindowSize({ 350, 205 }, ImGuiCond_FirstUseEver);
 	if (ImGui::Begin("Planet terrain")) {
-		ImGui::TextWrapped("Earth Topo surface color with shader-sampled elevation.");
+		if (m_SelectedCountry != 0) {
+			ImGui::TextWrapped("%s", m_Countries[m_SelectedCountry].c_str());
+			if (m_SelectedSubdivision != 0) {
+				ImGui::TextWrapped("%s", m_Subdivisions[m_SelectedSubdivision].name.c_str());
+			} else {
+				ImGui::TextWrapped("Click within the country to select a state or province.");
+			}
+			if (ImGui::Button("Clear selection")) {
+				SelectRegion(0, 0);
+			}
+		} else {
+			ImGui::TextWrapped("Click the globe to select a country.");
+		}
+		ImGui::Separator();
 		ImGui::SliderFloat("Elevation scale", &m_HeightScale,
 			0.0f, 0.2f, "%.3f", ImGuiSliderFlags_AlwaysClamp);
 		ImGui::SliderFloat("Elevation power", &m_HeightPow,
@@ -159,6 +192,11 @@ bool Renderer::DrawFrame(const FrameContext& frame) {
 
 		float heightScale;
 		float heightPow;
+		uint32_t borderMapIndex;
+		uint32_t regionMapIndex;
+		uint32_t regionSamplerIndex;
+		uint32_t selectedCountry;
+		uint32_t selectedSubdivision;
 	} parameters{
 		m_Camera.ViewProjection(static_cast<float>(frame.width) / static_cast<float>(frame.height)),
 		m_Heightmap->GetSampledImageDescriptorIndex(),
@@ -166,12 +204,27 @@ bool Renderer::DrawFrame(const FrameContext& frame) {
 		m_MapSampler->GetDescriptorIndex(),
 		m_HeightScale,
 		m_HeightPow,
+		m_BorderMap->GetSampledImageDescriptorIndex(),
+		m_RegionMap->GetSampledImageDescriptorIndex(),
+		m_RegionSampler->GetDescriptorIndex(),
+		m_SelectedCountry,
+		m_SelectedSubdivision,
 	};
 
+	const auto click = std::exchange(m_PendingClick, std::nullopt);
 	RenderGraph graph(m_DebugCallback);
 	const auto heightmap = graph.ImportTexture(m_Heightmap.Raw(), TextureLayout::ShaderRead);
 	const auto colorMap = graph.ImportTexture(m_ColorMap.Raw(), TextureLayout::ShaderRead);
+	const auto borderMap = graph.ImportTexture(m_BorderMap.Raw(), TextureLayout::ShaderRead);
+	const auto regionMap = graph.ImportTexture(m_RegionMap.Raw(), TextureLayout::ShaderRead);
 	const auto backbuffer = graph.ImportBackBuffer(*m_Swapchain, frame);
+	const auto pickTarget = graph.CreateTexture({
+		.width = frame.width,
+		.height = frame.height,
+		.format = TextureFormat::RGBA8_UNorm,
+		.usage = TextureUsage::RenderTarget | TextureUsage::TransferSrc,
+		.debugName = "Visible region IDs",
+	});
 	// Match the acquired frame so resizing also resizes the depth target.
 	const auto depth = graph.CreateTexture({
 		.width = frame.width,
@@ -184,8 +237,11 @@ bool Renderer::DrawFrame(const FrameContext& frame) {
 			.name = "Draw Earth",
 			.resources = {
 				RenderGraphUse::ColorAttachmentWrite(backbuffer),
+				RenderGraphUse::ColorAttachmentWrite(pickTarget),
 				RenderGraphUse::SampledRead(heightmap, PipelineStage::VertexShader),
 				RenderGraphUse::SampledRead(colorMap),
+				RenderGraphUse::SampledRead(borderMap),
+				RenderGraphUse::SampledRead(regionMap),
 				{depth,
 					{PipelineStage::EarlyFragmentTests | PipelineStage::LateFragmentTests,
 					 ResourceAccess::DepthStencilRead  | ResourceAccess::DepthStencilWrite},
@@ -198,6 +254,10 @@ bool Renderer::DrawFrame(const FrameContext& frame) {
 				.colorAttachments = {{
 					.target = frame.backBufferView,
 					.clearColor = {0.025f, 0.035f, 0.06f, 1.0f},
+				}, {
+					.target = context.GetTexture(pickTarget)->GetTextureView(),
+					.loadOp = click ? LoadOp::Clear : LoadOp::DontCare,
+					.storeOp = click ? StoreOp::Store : StoreOp::DontCare,
 				}},
 				.hasDepth = true,
 				.depthAttachment = {
@@ -225,6 +285,9 @@ bool Renderer::DrawFrame(const FrameContext& frame) {
 			commands.UseResource(m_Heightmap.Raw());
 			commands.UseResource(m_ColorMap.Raw());
 			commands.UseResource(m_MapSampler.Raw());
+			commands.UseResource(m_BorderMap.Raw());
+			commands.UseResource(m_RegionMap.Raw());
+			commands.UseResource(m_RegionSampler.Raw());
 			commands.SetPushConstants(&parameters, sizeof(parameters));
 
 			commands.BindVertexBuffer(m_VertexBuffer.Raw());
@@ -235,6 +298,28 @@ bool Renderer::DrawFrame(const FrameContext& frame) {
 			commands.EndRendering();
 		}
 	);
+
+	RenderGraphResource pickReadback;
+	constexpr uint32_t regionPixelBytes = 4;
+	if (click) {
+		pickReadback = graph.CreateBuffer({
+			.size = uint64_t(frame.width) * frame.height * regionPixelBytes,
+			.usage = BufferUsage::TransferDst,
+			.memoryUsage = MemoryUsage::GPUToCPU,
+			.debugName = "Region pick readback",
+		});
+		graph.AddPass({
+			.name = "Read region selection",
+			.resources = {
+				{pickTarget, {PipelineStage::Transfer, ResourceAccess::TransferRead}, TextureLayout::TransferSrc},
+				{pickReadback, {PipelineStage::Transfer, ResourceAccess::TransferWrite},
+					TextureLayout::Undefined, RenderGraphAccess::Write},
+			},
+		}, [&](RenderGraphContext& context) {
+			context.GetCommands().CopyTextureToBuffer(context.GetTexture(pickTarget),
+				context.GetBuffer(pickReadback), {.width = frame.width, .height = frame.height});
+		});
+	}
 
 	bool uiSucceeded = true;
 	graph.AddPass({
@@ -263,14 +348,32 @@ bool Renderer::DrawFrame(const FrameContext& frame) {
 		return false;
 	}
 
+	if (click) {
+		const auto x = std::min(static_cast<uint32_t>(click->x * frame.width), frame.width - 1);
+		const auto y = std::min(static_cast<uint32_t>(click->y * frame.height), frame.height - 1);
+		const auto offset = (uint64_t(y) * frame.width + x) * regionPixelBytes;
+		std::array<uint8_t, regionPixelBytes> ids{};
+		submission.Wait(*m_Device);
+		if (graph.GetBuffer(pickReadback)->ReadData(ids.data(), ids.size(), offset) != Result::Success) {
+			std::cerr << "Failed to read region selection.\n";
+			return false;
+		}
+		SelectRegion(ids[0] | (uint32_t(ids[1]) << 8), ids[2] | (uint32_t(ids[3]) << 8));
+	}
+
 	return uiSucceeded;
 }
 
-bool Renderer::LoadTexture(const std::filesystem::path& path, bool color, Ref<Texture>& texture) {
+bool Renderer::LoadTexture(const std::filesystem::path& path, TextureFormat format, Ref<Texture>& texture) {
 	int width = 0;
 	int height = 0;
 	int channels = 0;
-	const int components = color ? STBI_rgb_alpha : STBI_grey;
+	int components = STBI_rgb_alpha;
+	if (format == TextureFormat::R8_UNorm) {
+		components = STBI_grey;
+	} else if (format == TextureFormat::RG8_UNorm) {
+		components = STBI_grey_alpha;
+	}
 	const std::unique_ptr<stbi_uc, decltype(&stbi_image_free)> pixels(
 		stbi_load(path.string().c_str(), &width, &height, &channels, components), stbi_image_free);
 	if (!pixels) {
@@ -283,7 +386,7 @@ bool Renderer::LoadTexture(const std::filesystem::path& path, bool color, Ref<Te
 		m_Device->CreateTexture({
 			.width = uint32_t(width),
 			.height = uint32_t(height),
-			.format = color ? TextureFormat::RGBA8_SRGB : TextureFormat::R8_UNorm,
+			.format = format,
 			.usage = TextureUsage::ShaderResource | TextureUsage::TransferDst,
 		}, texture) != Result::Success ||
 		texture->UploadData(pixels.get(), uint32_t(size)) != Result::Success) {
@@ -292,6 +395,64 @@ bool Renderer::LoadTexture(const std::filesystem::path& path, bool color, Ref<Te
 	}
 
 	return true;
+}
+
+bool Renderer::LoadPoliticalMap(const std::filesystem::path& images) {
+	// Natural Earth Admin 0 and Admin 1 data, rasterized in equirectangular coordinates.
+	const auto namesPath = images / "political_names.txt";
+	std::ifstream names(namesPath);
+	uint32_t countryCount = 0;
+	uint32_t subdivisionCount = 0;
+	std::string line;
+	const auto invalidNames = [&] {
+		std::cerr << "Failed to load political region names: " << namesPath << '\n';
+		return false;
+	};
+	if (!(names >> countryCount >> subdivisionCount) || countryCount == 0 || countryCount > UINT16_MAX ||
+		subdivisionCount > UINT16_MAX) {
+		return invalidNames();
+	}
+	std::getline(names, line);
+	// Index zero represents no region in both tables.
+	m_Countries.resize(countryCount + 1);
+	m_Subdivisions.resize(subdivisionCount + 1);
+	for (uint32_t id = 1; id <= countryCount; ++id) {
+		if (!std::getline(names, m_Countries[id]) || m_Countries[id].empty()) {
+			return invalidNames();
+		}
+	}
+	for (uint32_t id = 1; id <= subdivisionCount; ++id) {
+		if (!std::getline(names, line)) {
+			return invalidNames();
+		}
+		const size_t separator = line.find(' ');
+		if (separator == std::string::npos || separator + 1 == line.size()) {
+			return invalidNames();
+		}
+		auto& subdivision = m_Subdivisions[id];
+		const char* end = line.data() + separator;
+		const auto result = std::from_chars(line.data(), end, subdivision.country);
+		if (result.ec != std::errc{} || result.ptr != end || subdivision.country > countryCount) {
+			return invalidNames();
+		}
+		subdivision.name = line.substr(separator + 1);
+	}
+
+	return LoadTexture(images / "political_borders.png", TextureFormat::RG8_UNorm, m_BorderMap) &&
+		LoadTexture(images / "political_ids.png", TextureFormat::RGBA8_UNorm, m_RegionMap) &&
+		m_Device->CreateSampler({
+			.minFilter = Filter::Nearest,
+			.magFilter = Filter::Nearest,
+			.addressU = SamplerAddressMode::Repeat,
+			.addressV = SamplerAddressMode::ClampToEdge,
+		}, m_RegionSampler) == Result::Success;
+}
+
+void Renderer::SelectRegion(uint32_t country, uint32_t subdivision) {
+	const bool withinSelectedCountry = country != 0 && country == m_SelectedCountry;
+	m_SelectedCountry = country < m_Countries.size() ? country : 0;
+	m_SelectedSubdivision = withinSelectedCountry && subdivision < m_Subdivisions.size() &&
+		m_Subdivisions[subdivision].country == country ? subdivision : 0;
 }
 
 Renderer::Mesh Renderer::CreateSpherifiedCube(uint32_t subdivisions) {

@@ -6,6 +6,9 @@
 
 #include <filesystem>
 #include <memory>
+#include <optional>
+#include <string>
+#include <vector>
 
 #include <glm/glm.hpp>
 
@@ -38,7 +41,10 @@ private:
 		std::vector<uint32_t> indices;
 	};
 	Mesh CreateSpherifiedCube(uint32_t subdivisions);
-	bool LoadTexture(const std::filesystem::path& path, bool color, RealRHI::Ref<RealRHI::Texture>& texture);
+	bool LoadTexture(const std::filesystem::path& path, RealRHI::TextureFormat format,
+		RealRHI::Ref<RealRHI::Texture>& texture);
+	bool LoadPoliticalMap(const std::filesystem::path& images);
+	void SelectRegion(uint32_t country, uint32_t subdivision);
 private:
 	RealRHI::DebugCallback m_DebugCallback = nullptr;
 	// Resources are destroyed before their device, after GPU work has finished.
@@ -55,6 +61,19 @@ private:
 	RealRHI::Ref<RealRHI::Texture> m_Heightmap;
 	RealRHI::Ref<RealRHI::Texture> m_ColorMap;
 	RealRHI::Ref<RealRHI::Sampler> m_MapSampler;
+	RealRHI::Ref<RealRHI::Texture> m_BorderMap;
+	RealRHI::Ref<RealRHI::Texture> m_RegionMap;
+	RealRHI::Ref<RealRHI::Sampler> m_RegionSampler;
+
+	struct Subdivision {
+		uint32_t country = 0;
+		std::string name;
+	};
+	std::vector<std::string> m_Countries;
+	std::vector<Subdivision> m_Subdivisions;
+	std::optional<glm::vec2> m_PendingClick;
+	uint32_t m_SelectedCountry = 0;
+	uint32_t m_SelectedSubdivision = 0;
 
 	Camera m_Camera;
 	RealRHI::Ref<RealRHI::Shader> m_Shader;

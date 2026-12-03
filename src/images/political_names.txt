@@ -1,0 +1,4848 @@
+258 4589
+Aruba
+Afghanistan
+Angola
+Anguilla
+Albania
+Åland Islands
+Andorra
+United Arab Emirates
+Argentina
+Armenia
+American Samoa
+Antarctica
+Ashmore and Cartier Islands
+French Southern and Antarctic Lands
+Antigua and Barbuda
+Australia
+Austria
+Azerbaijan
+Burundi
+Belgium
+Benin
+Burkina Faso
+Bangladesh
+Bulgaria
+Bahrain
+Bahamas
+Bosnia and Herzegovina
+Bajo Nuevo Bank (Petrel Islands)
+Saint-Barthélemy
+Belarus
+Belize
+Bermuda
+Bolivia
+Brazil
+Barbados
+Brazilian Island
+Brunei Darussalam
+Bir Tawil
+Bhutan
+Botswana
+Central African Republic
+Canada
+Switzerland
+Chile
+China
+Côte d'Ivoire
+Clipperton Island
+Cameroon
+Cyprus U.N. Buffer Zone
+Democratic Republic of the Congo
+Republic of the Congo
+Cook Islands
+Colombia
+Comoros
+Republic of Cabo Verde
+Costa Rica
+Coral Sea Islands
+Cuba
+Curaçao
+Cayman Islands
+Northern Cyprus
+Cyprus
+Czech Republic
+Germany
+Djibouti
+Dominica
+Denmark
+Dominican Republic
+Algeria
+Ecuador
+Egypt
+Eritrea
+Dhekelia
+Spain
+Estonia
+Ethiopia
+Finland
+Fiji
+Falkland Islands / Malvinas
+France
+Faeroe Islands
+Federated States of Micronesia
+Gabon
+United Kingdom
+Georgia
+Guernsey
+Ghana
+Gibraltar
+Guinea
+The Gambia
+Guinea-Bissau
+Equatorial Guinea
+Greece
+Grenada
+Greenland
+Guatemala
+Guam
+Guyana
+Hong Kong
+Heard I. and McDonald Islands
+Honduras
+Croatia
+Haiti
+Hungary
+Indonesia
+Isle of Man
+India
+Indian Ocean Territories
+British Indian Ocean Territory
+Ireland
+Iran
+Iraq
+Iceland
+Israel
+Italy
+Jamaica
+Jersey
+Jordan
+Japan
+Baikonur Cosmodrome
+Siachen Glacier
+Kazakhstan
+Kenya
+Kyrgyzstan
+Cambodia
+Kiribati
+Saint Kitts and Nevis
+Republic of Korea
+Kosovo
+Kuwait
+Lao PDR
+Lebanon
+Liberia
+Libya
+Saint Lucia
+Liechtenstein
+Sri Lanka
+Lesotho
+Lithuania
+Luxembourg
+Latvia
+Macao
+Saint-Martin
+Morocco
+Monaco
+Moldova
+Madagascar
+Maldives
+Mexico
+Marshall Islands
+North Macedonia
+Mali
+Malta
+Myanmar
+Montenegro
+Mongolia
+Northern Mariana Islands
+Mozambique
+Mauritania
+Montserrat
+Mauritius
+Malawi
+Malaysia
+Namibia
+New Caledonia
+Niger
+Norfolk Island
+Nigeria
+Nicaragua
+Niue
+Netherlands
+Norway
+Nepal
+Nauru
+New Zealand
+Oman
+Pakistan
+Panama
+Pitcairn Islands
+Peru
+Spratly Islands
+Philippines
+Palau
+Papua New Guinea
+Poland
+Puerto Rico
+Dem. Rep. Korea
+Portugal
+Paraguay
+Palestine
+French Polynesia
+Qatar
+Romania
+Russian Federation
+Rwanda
+Western Sahara
+Saudi Arabia
+Scarborough Reef
+Sudan
+South Sudan
+Senegal
+Serranilla Bank
+Singapore
+South Georgia and the Islands
+Saint Helena
+Solomon Islands
+Sierra Leone
+El Salvador
+San Marino
+Somaliland
+Somalia
+Southern Patagonian Ice Field
+Saint Pierre and Miquelon
+Serbia
+São Tomé and Principe
+Suriname
+Slovakia
+Slovenia
+Sweden
+Kingdom of eSwatini
+Sint Maarten
+Seychelles
+Syria
+Turks and Caicos Islands
+Chad
+Togo
+Thailand
+Tajikistan
+Turkmenistan
+Timor-Leste
+Tonga
+Trinidad and Tobago
+Tunisia
+Turkey
+Tuvalu
+Taiwan
+Tanzania
+Uganda
+Ukraine
+United States Minor Outlying Islands
+Uruguay
+United States
+US Naval Base Guantanamo Bay
+Uzbekistan
+Vatican
+Saint Vincent and the Grenadines
+Venezuela
+British Virgin Islands
+United States Virgin Islands
+Vietnam
+Vanuatu
+Wallis and Futuna Islands
+Akrotiri
+Samoa
+Yemen
+South Africa
+Zambia
+Zimbabwe
+1 Aruba
+2 Badghis
+2 Hirat
+2 Bamyan
+2 Balkh
+2 Faryab
+2 Jawzjan
+2 Ghor
+2 Sari Pul
+2 Farah
+2 Hilmand
+2 Nimroz
+2 Uruzgan
+2 Uruzgan
+2 Kandahar
+2 Zabul
+2 Ghazni
+2 Khost
+2 Paktika
+2 Badakhshan
+2 Nuristan
+2 Kunar
+2 Kunduz
+2 Nangarhar
+2 Takhar
+2 Baghlan
+2 Kabul
+2 Kapisa
+2 Parwan
+2 Laghman
+2 Logar
+2 Parwan
+2 Samangan
+2 Wardak
+2 Paktya
+3 Lunda Norte
+3 Lunda Sul
+3 Malanje
+3 Bengo
+3 Cuanza Norte
+3 Cuanza Sul
+3 Luanda
+3 Uíge
+3 Zaire
+3 Cabinda
+3 Bié
+3 Benguela
+3 Cuando Cubango
+3 Cunene
+3 Huambo
+3 Huíla
+3 Moxico
+3 Namibe
+4 Blowing Point
+4 East End
+4 George Hill
+4 Island Harbour
+4 North Hill
+4 North Side
+4 Sandy Ground
+4 Sandy Hill
+4 South Hill
+4 Stoney Ground
+4 The Farrington
+4 The Quarter
+4 The Valley
+4 West End
+5 Durrës
+5 Fier
+5 Shkodër
+5 Kukës
+5 Vlorë
+5 Korçë
+5 Berat
+5 Elbasan
+5 Gjirokastër
+5 Dibër
+5 Lezhë
+5 Tiranë
+6 Jomala
+6 Eckerö
+6 Föglö
+6 Mariehamn
+6 Lemland
+6 Lumparland
+6 Vårdö
+6 Sottunga
+6 Kumlinge
+6 Brändö
+6 Kökar
+7 Andorra la Vella
+7 La Massana
+7 Ordino
+7 Canillo
+7 Encamp
+7 Escaldes-Engordany
+7 Sant Julià de Lòria
+8 Ras Al Khaymah
+8 Umm Al Qaywayn
+8 Fujayrah
+8 Neutral Zone
+8 Ajman
+8 Neutral Zone
+8 Sharjah
+8 Abu Dhabi
+8 Dubay
+9 Santa Cruz
+9 Tierra del Fuego
+9 San Juan
+9 Chubut
+9 Mendoza
+9 Neuquén
+9 Buenos Aires
+9 La Pampa
+9 Río Negro
+9 San Luis
+9 Córdoba
+9 Catamarca
+9 Jujuy
+9 La Rioja
+9 Salta
+9 Santiago del Estero
+9 Tucumán
+9 Chaco
+9 Formosa
+9 Corrientes
+9 Entre Ríos
+9 Santa Fe
+9 Misiones
+9 Ciudad de Buenos Aires
+10 Aragatsotn
+10 Armavir
+10 Shirak
+10 Tavush
+10 Ararat
+10 Gegharkunik
+10 Kotayk
+10 Lori
+10 Erevan
+10 Syunik
+10 Vayots Dzor
+11 Eastern
+11 Manu's
+11 Rose Atoll
+11 Swain's Island
+11 Western
+12 Antarctica
+13 Ashmore and Cartier Islands
+14 Archipel des Kerguelen
+14 Archipel des Crozet
+14 Iles Saint-Paul et Nouvelle-Amsterdam
+14 Iles Eparses de l'ocean Indien
+15 Barbuda
+15 Redonda
+15 Saint George
+15 Saint Peter
+15 Saint Philip
+15 Saint Paul
+15 Saint Mary
+15 Saint John
+16 Macquarie Island
+16 Jervis Bay Territory
+16 Northern Territory
+16 Western Australia
+16 Australian Capital Territory
+16 New South Wales
+16 South Australia
+16 Victoria
+16 Queensland
+16 Lord Howe Island
+16 Tasmania
+17 Vorarlberg
+17 Burgenland
+17 Steiermark
+17 Kärnten
+17 Oberösterreich
+17 Salzburg
+17 Tirol
+17 Niederösterreich
+17 Wien
+18 Ağstafa
+18 Daşkəsən
+18 Gədəbəy
+18 Gəncə
+18 Xanlar
+18 Goranboy
+18 Kəlbəcər
+18 Mingəçevir
+18 Qazax
+18 Şəmkir
+18 Samux
+18 Tovuz
+18 Yevlakh Rayon
+18 Bakı
+18 Abşeron
+18 Ağdam
+18 Ağdaş
+18 Ağsu
+18 Hajigabul
+18 Astara
+18 Bərdə
+18 Beyləqan
+18 Biləsuvar
+18 Cəbrayıl
+18 Cəlilabad
+18 Dəvəçi
+18 Füzuli
+18 Göyçay
+18 İmişli
+18 İsmayıllı
+18 Kürdəmir
+18 Lankaran
+18 Masallı
+18 Lerik
+18 Neftçala
+18 Qobustan
+18 Siyəzən
+18 Saatlı
+18 Sabirabad
+18 Salyan
+18 Şamaxı
+18 Sumqayıt
+18 Ucar
+18 Xizı
+18 Yardımlı
+18 Zərdab
+18 Ağcabədi
+18 Balakən
+18 Qəbələ
+18 Oğuz
+18 Qax
+18 Şəki
+18 Quba
+18 Qusar
+18 Xaçmaz
+18 Zaqatala
+18 Xocavənd
+18 Lankaran
+18 Qubadli
+18 Şuşa
+18 Tərtər
+18 Xocalı
+18 Zəngilan
+18 Sədərək
+18 Ordubad
+18 Şərur
+18 Babək
+18 Culfa
+18 Naxçıvan
+18 Şahbuz
+18 Stepanakert
+18 Naftalan
+18 Lankaran
+18 Shirvan
+18 Şəki
+18 Şuşa
+18 Yevlakh
+18 Kangarli
+19 Cankuzo
+19 Karuzi
+19 Rutana
+19 Ruyigi
+19 Bubanza
+19 Bururi
+19 Cibitoke
+19 Gitega
+19 Kayanza
+19 Makamba
+19 Ngozi
+19 Kirundo
+19 Muyinga
+19 Bujumbura Mairie
+19 Muramvya
+19 Bujumbura Rural
+19 Mwaro
+20 Hainaut
+20 Limburg
+20 Brussels
+20 Flemish Brabant
+20 Namur
+20 Luxembourg
+20 East Flanders
+20 West Flanders
+20 Antwerp
+20 Liege
+20 Walloon Brabant
+21 Borgou
+21 Alibori
+21 Collines
+21 Atlantique
+21 Littoral
+21 Kouffo
+21 Ouémé
+21 Zou
+21 Plateau
+21 Mono
+21 Atakora
+21 Donga
+22 Kompienga
+22 Gourma
+22 Houet
+22 Kénédougou
+22 Banwa
+22 Kossi
+22 Balé
+22 Mou Houn
+22 Oudalan
+22 Soum
+22 Nayala
+22 Sourou
+22 Bam
+22 Boulkiemdé
+22 Kourwéogo
+22 Bazéga
+22 Kadiogo
+22 Oubritenga
+22 Passoré
+22 Zondoma
+22 Sanguié
+22 Sissili
+22 Ziro
+22 Loroum
+22 Yatenga
+22 Namentenga
+22 Sanmatenga
+22 Boulgou
+22 Koulpélogo
+22 Ganzourgou
+22 Kouritenga
+22 Nahouri
+22 Zoundwéogo
+22 Bougouriba
+22 Ioba
+22 Tuy
+22 Léraba
+22 Komoé
+22 Poni
+22 Gnagna
+22 Komondjari
+22 Séno
+22 Yagha
+22 Tapoa
+22 Noumbiel
+23 Dhaka
+23 Khulna
+23 Barisal
+23 Chittagong
+23 Sylhet
+23 Rajshahi
+23 Rangpur
+24 Sliven
+24 Haskovo
+24 Stara Zagora
+24 Pazardzhik
+24 Plovdiv
+24 Smolyan
+24 Kardzhali
+24 Grad Sofiya
+24 Sofia
+24 Pernik
+24 Gabrovo
+24 Lovech
+24 Pleven
+24 Veliko Tarnovo
+24 Montana
+24 Vratsa
+24 Kyustendil
+24 Vidin
+24 Burgas
+24 Yambol
+24 Razgrad
+24 Targovishte
+24 Shumen
+24 Dobrich
+24 Varna
+24 Silistra
+24 Ruse
+24 Blagoevgrad
+25 Al Janūbīyah
+25 Ash Shamālīyah
+25 Al Wusţá
+25 Al Manāmah
+25 Al Muḩarraq
+26 New Providence
+26 City of Freeport
+26 West Grand Bahama
+26 East Grand Bahama
+26 North Abaco
+26 Central Abaco
+26 South Abaco
+26 Moore's Island
+26 Berry Islands
+26 North Andros
+26 Central Andros
+26 Mangrove Cay
+26 South Andros
+26 Black Point
+26 Exuma
+26 Spanish Wells
+26 Harbour Island
+26 North Eleuthera
+26 Central Eleuthera
+26 South Eleuthera
+26 Cat Island
+26 San Salvador
+26 Rum Cay
+26 Long Island
+26 Ragged Island
+26 Crooked Island and Long Cay
+26 Acklins
+26 Mayaguana
+26 Inagua
+26 Bimini
+27 West Bosnia
+27 Una-Sana
+27 Central Bosnia
+27 West Herzegovina
+27 Herzegovina-Neretva
+27 Tuzla
+27 Zenica-Doboj
+27 Sarajevo
+27 Bosnian Podrinje
+27 Posavina
+27 Doboj
+27 Banja Luka
+27 Brčko Distrikt
+27 Bijeljina
+27 Vlasenica
+27 Sarajevo-romanija
+27 Foča
+27 Trebinje
+29 Saint Barthélemy
+30 Brest
+30 Gomel
+30 Mogilev
+30 Vitebsk
+30 Grodno
+30 Minsk
+30 City of Minsk
+31 Belize
+31 Cayo
+31 Corozal
+31 Orange Walk
+31 Stann Creek
+31 Toledo
+32 City of Hamilton
+32 City of Saint George
+32 Devonshire
+32 Hamilton
+32 Paget
+32 Pembroke
+32 Saint George's
+32 Sandys
+32 Smith's
+32 Southampton
+32 Warwick
+33 Cochabamba
+33 Chuquisaca
+33 El Beni
+33 La Paz
+33 Oruro
+33 Pando
+33 Potosí
+33 Santa Cruz
+33 Tarija
+34 Goiás
+34 São Paulo
+34 Pernambuco
+34 Acre
+34 Amazonas
+34 Maranhão
+34 Pará
+34 Rondônia
+34 Tocantins
+34 Distrito Federal
+34 Mato Grosso do Sul
+34 Minas Gerais
+34 Mato Grosso
+34 Rio Grande do Sul
+34 Paraná
+34 Santa Catarina
+34 Ceará
+34 Piauí
+34 Alagoas
+34 Bahia
+34 Espírito Santo
+34 Paraíba
+34 Rio de Janeiro
+34 Rio Grande do Norte
+34 Sergipe
+34 Roraima
+34 Amapá
+35 Christ Church
+35 Saint Andrew
+35 Saint George
+35 Saint James
+35 Saint John
+35 Saint Joseph
+35 Saint Lucy
+35 Saint Michael
+35 Saint Peter
+35 Saint Philip
+35 Saint Thomas
+37 Belait
+37 Brunei and Muara
+37 Temburong
+37 Tutong
+39 Chhukha
+39 Daga
+39 Ha
+39 Paro
+39 Gasa
+39 Samchi
+39 Thimphu
+39 Punakha
+39 Bumthang
+39 Chirang
+39 Geylegphug
+39 Lhuntshi
+39 Tashi Yangtse
+39 Shemgang
+39 Tongsa
+39 Wangdi Phodrang
+39 Mongar
+39 Pemagatsel
+39 Samdrup Jongkhar
+39 Tashigang
+172 Bouvet Island
+40 Ghanzi
+40 Kgalagadi
+40 North-West
+40 Central
+40 Kgatleng
+40 Kweneng
+40 South-East
+40 Southern
+40 North-East
+40 Gaborone
+40 Francistown
+40 Lobatse
+40 Selebi-Phikwe
+40 Sowa
+40 Jwaneng
+41 Bangui
+41 Ombella-M'Poko
+41 Basse-Kotto
+41 Lobaye
+41 Mambéré-Kadéï
+41 Sangha-Mbaéré
+41 Nana-Mambéré
+41 Ouham-Pendé
+41 Bamingui-Bangoran
+41 Nana-Grébizi
+41 Kémo
+41 Ouaka
+41 Ouham
+41 Vakaga
+41 Haute-Kotto
+41 Haut-Mbomou
+41 Mbomou
+42 Manitoba
+42 Saskatchewan
+42 Alberta
+42 British Columbia
+42 Nunavut
+42 Northwest Territories
+42 Yukon
+42 Ontario
+42 Québec
+42 New Brunswick
+42 Nova Scotia
+42 Newfoundland and Labrador
+42 Prince Edward Island
+43 Genève
+43 Jura
+43 Neuchâtel
+43 Aargau
+43 Lucerne
+43 Nidwalden
+43 Valais
+43 Appenzell Ausserrhoden
+43 Sankt Gallen
+43 Ticino
+43 Glarus
+43 Graubünden
+43 Schaffhausen
+43 Schwyz
+43 Thurgau
+43 Uri
+43 Zürich
+43 Zug
+43 Fribourg
+43 Vaud
+43 Basel-Landschaft
+43 Bern
+43 Basel-Stadt
+43 Solothurn
+43 Obwalden
+43 Appenzell Innerrhoden
+44 Ñuble
+44 Aisén del General Carlos Ibáñez del Campo
+44 Magallanes y Antártica Chilena
+44 Tarapacá
+44 Arica y Parinacota
+44 Antofagasta
+44 Atacama
+44 Coquimbo
+44 Región Metropolitana de Santiago
+44 Valparaíso
+44 La Araucanía
+44 Los Ríos
+44 Bío-Bío
+44 Libertador General Bernardo O'Higgins
+44 Los Lagos
+44 Maule
+45 Gansu
+45 Qinghai
+45 Guangxi
+45 Guizhou
+45 Chongqing
+45 Beijing
+45 Fujian
+45 Anhui
+45 Guangdong
+45 Xizang
+45 Xinjiang
+45 Hainan
+45 Ningxia
+45 Shaanxi
+45 Shanxi
+45 Hubei
+45 Hunan
+45 Sichuan
+45 Yunnan
+45 Hebei
+45 Henan
+45 Liaoning
+45 Shandong
+45 Tianjin
+45 Jiangxi
+45 Jiangsu
+45 Shanghai
+45 Zhejiang
+45 Jilin
+45 Inner Mongol
+45 Heilongjiang
+46 Savanes
+46 Denguélé
+46 Bafing
+46 Dix-Huit Montagnes
+46 Worodougou
+46 Marahoué
+46 Fromager
+46 Haut-Sassandra
+46 Sud-Bandama
+46 Bas-Sassandra
+46 Zanzan
+46 Vallée du Bandama
+46 Agnéby
+46 N'zi-Comoé
+46 Lagunes
+46 Cavally
+46 Comoe
+46 Lacs
+46 Sud-Comoé
+47 Clipperton Island
+48 Extrême-Nord
+48 Littoral
+48 Nord-Ouest
+48 Centre
+48 Est
+48 Adamaoua
+48 Nord
+48 Ouest
+48 Sud-Ouest
+48 Sud
+50 Équateur
+50 Orientale
+50 Bandundu
+50 Kasaï-Occidental
+50 Bas-Congo
+50 Kinshasa City
+50 Sud-Kivu
+50 Maniema
+50 Kasaï-Oriental
+50 Katanga
+50 Nord-Kivu
+51 Cuvette-Ouest
+51 Bouenza
+51 Likouala
+51 Sangha
+51 Pool
+51 Cuvette
+51 Kouilou
+51 Lékoumou
+51 Niari
+51 Plateaux
+51 Brazzaville
+51 Pointe Noire
+52 Atiu
+52 Aitutaki
+52 Mangaia
+52 Rarotonga
+52 Mitiaro
+52 Mauke
+52 Palmerston
+52 Pukapuka
+52 Rakahanga
+52 Manihiki
+52 Penrhyn
+53 Amazonas
+53 Antioquia
+53 Boyacá
+53 Córdoba
+53 Santander
+53 La Guajira
+53 San Andrés y Providencia
+53 Caldas
+53 Cundinamarca
+53 Bogota
+53 Quindío
+53 Risaralda
+53 Tolima
+53 Caquetá
+53 Cauca
+53 Huila
+53 Nariño
+53 Putumayo
+53 Valle del Cauca
+53 Atlántico
+53 Bolívar
+53 Cesar
+53 Chocó
+53 Magdalena
+53 Sucre
+53 Arauca
+53 Norte de Santander
+53 Casanare
+53 Guaviare
+53 Guainía
+53 Meta
+53 Vaupés
+53 Vichada
+54 Moûhîlî
+54 Andjazîdja
+54 Andjouân
+55 Brava
+55 São Filipe
+55 Mosteiros
+55 Santa Catarina do Fogo
+55 Tarrafal
+55 Santa Catarina
+55 São Miguel
+55 Santa Cruz
+55 São Salvador do Mundo
+55 São Lourenço dos Órgãos
+55 São Domingos
+55 Ribeira Grande de Santiago
+55 Praia
+55 Maio
+55 Boa Vista
+55 Sal
+55 Ribeira Brava
+55 Tarrafal de São Nicolau
+55 São Vicente
+55 Porto Novo
+55 Ribeira Grande
+55 Paul
+56 Cartago
+56 Heredia
+56 Limón
+56 Puntarenas
+56 San José
+56 Alajuela
+56 Guanacaste
+57 Coral Sea Islands
+58 Cienfuegos
+58 Isla de la Juventud
+58 Pinar del Río
+58 Sancti Spíritus
+58 Ciego de Ávila
+58 Camagüey
+58 Guantánamo
+58 Granma
+58 Holguín
+58 Las Tunas
+58 Santiago de Cuba
+58 Ciudad de la Habana
+58 Artemisa
+58 Matanzas
+58 Villa Clara
+58 Mayabeque
+59 Curaçao
+60 Cayman Islands
+61 Northern Cyprus
+62 Larnaca
+62 Nicosia
+62 Paphos
+62 Famagusta
+62 Limassol
+63 Ústecký
+63 Plzeňský
+63 Jihomoravský
+63 Zlínský
+63 Olomoucký
+63 Pardubický
+63 Karlovarský
+63 Jihočeský
+63 Vysočina
+63 Prague
+63 Středočeský
+63 Liberecký
+63 Královéhradecký
+63 Moravskoslezský
+64 Nordrhein-Westfalen
+64 Baden-Württemberg
+64 Hessen
+64 Bremen
+64 Niedersachsen
+64 Thüringen
+64 Hamburg
+64 Schleswig-Holstein
+64 Rheinland-Pfalz
+64 Saarland
+64 Bayern
+64 Berlin
+64 Sachsen-Anhalt
+64 Sachsen
+64 Brandenburg
+64 Mecklenburg-Vorpommern
+65 Ali Sabieh
+65 Djibouti
+65 Arta
+65 Dikhil
+65 Obock
+65 Tadjourah
+66 Saint Andrew
+66 Saint David
+66 Saint George
+66 Saint John
+66 Saint Joseph
+66 Saint Luke
+66 Saint Mark
+66 Saint Patrick
+66 Saint Paul
+66 Saint Peter
+67 Midtjylland
+67 Syddanmark
+67 Nordjylland
+67 Hovedstaden
+67 Sjaælland
+68 Santiago
+68 Santiago Rodríguez
+68 Valverde
+68 San Juan
+68 Santo Domingo
+68 Sánchez Ramírez
+68 San Pedro de Macorís
+68 Monte Cristi
+68 Puerto Plata
+68 Dajabón
+68 Espaillat
+68 Hermanas
+68 Bahoruco
+68 Barahona
+68 Independencia
+68 La Estrelleta
+68 Pedernales
+68 Azua
+68 La Vega
+68 Monseñor Nouel
+68 Peravia
+68 San José de Ocoa
+68 Duarte
+68 Hato Mayor
+68 Monte Plata
+68 María Trinidad Sánchez
+68 Samaná
+68 San Cristóbal
+68 Distrito Nacional
+68 El Seybo
+68 La Altagracia
+68 La Romana
+69 Adrar
+69 Aïn Témouchent
+69 Oran
+69 Sidi Bel Abbès
+69 Tlemcen
+69 Béchar
+69 Naâma
+69 Tindouf
+69 Annaba
+69 El Tarf
+69 Jijel
+69 Skikda
+69 Illizi
+69 Tamanghasset
+69 El Bayadh
+69 El Oued
+69 Ghardaïa
+69 Laghouat
+69 Ouargla
+69 Alger
+69 Boumerdès
+69 Tizi Ouzou
+69 Tipaza
+69 Aïn Defla
+69 Chlef
+69 Mascara
+69 Mostaganem
+69 Relizane
+69 Saïda
+69 Tiaret
+69 Tissemsilt
+69 Bordj Bou Arréridj
+69 Béjaïa
+69 Blida
+69 Bouira
+69 Biskra
+69 Djelfa
+69 Médéa
+69 M'Sila
+69 Sétif
+69 Batna
+69 Constantine
+69 Guelma
+69 Khenchela
+69 Mila
+69 Oum el Bouaghi
+69 Souk Ahras
+69 Tébessa
+70 Azuay
+70 El Oro
+70 Loja
+70 Zamora Chinchipe
+70 Galápagos
+70 Bolivar
+70 Cañar
+70 Cotopaxi
+70 Guayas
+70 Los Rios
+70 Manabi
+70 Chimborazo
+70 Morona Santiago
+70 Orellana
+70 Pichincha
+70 Pastaza
+70 Napo
+70 Tungurahua
+70 Esmeraldas
+70 Carchi
+70 Imbabura
+70 Sucumbios
+70 Santa Elena
+70 Santo Domingo de los Tsáchilas
+71 Al Gharbiyah
+71 Al Isma`iliyah
+71 Al Minufiyah
+71 Al Qahirah
+71 Al Qalyubiyah
+71 Ash Sharqiyah
+71 As Suways
+71 Ad Daqahliyah
+71 Bur Sa`id
+71 Dumyat
+71 Matruh
+71 Al Buhayrah
+71 Al Fayyum
+71 Al Iskandariyah
+71 Al Jizah
+71 Al Minya
+71 Bani Suwayf
+71 Kafr ash Shaykh
+71 Aswan
+71 Asyut
+71 Al Wadi at Jadid
+71 Qina
+71 Suhaj
+71 Al Bahr al Ahmar
+71 Janub Sina'
+71 Shamal Sina'
+71 Luxor
+72 Gash Barka
+72 Anseba
+72 Debub
+72 Semenawi Keyih Bahri
+72 Maekel
+72 Debubawi Keyih Bahri
+73 Dhekelia
+74 Álava
+74 Albacete
+74 Alicante
+74 Almería
+74 Asturias
+74 Ávila
+74 Badajoz
+74 Baleares
+74 Barcelona
+74 Burgos
+74 Cáceres
+74 Cádiz
+74 Cantabria
+74 Castellón
+74 Ceuta
+74 Ciudad Real
+74 Córdoba
+74 Cuenca
+74 Gerona
+74 Granada
+74 Guadalajara
+74 Gipuzkoa
+74 Huelva
+74 Huesca
+74 Jaén
+74 La Coruña
+74 La Rioja
+74 Las Palmas
+74 León
+74 Lérida
+74 Lugo
+74 Madrid
+74 Málaga
+74 Melilla
+74 Murcia
+74 Navarra
+74 Orense
+74 Palencia
+74 Pontevedra
+74 Salamanca
+74 Santa Cruz de Tenerife
+74 Segovia
+74 Sevilla
+74 Soria
+74 Tarragona
+74 Teruel
+74 Toledo
+74 Valencia
+74 Valladolid
+74 Bizkaia
+74 Zamora
+74 Zaragoza
+75 Harju
+75 Ida-Viru
+75 Järva
+75 Jõgeva
+75 Lääne-Viru
+75 Tartu
+75 Hiiu
+75 Lääne
+75 Pärnu
+75 Põlva
+75 Rapla
+75 Valga
+75 Viljandi
+75 Võru
+75 Saare
+76 Amhara
+76 Tigray
+76 Afar
+76 Southern Nations, Nationalities and Peoples
+76 Gambela Peoples
+76 Oromiya
+76 Benshangul-Gumaz
+76 Addis Ababa
+76 Somali
+76 Dire Dawa
+76 Harari People
+77 Lapland
+77 Central Finland
+77 Northern Savonia
+77 Kainuu
+77 Northern Ostrobothnia
+77 Central Ostrobothnia
+77 Ostrobothnia
+77 Southern Ostrobothnia
+77 Päijät-Häme
+77 Tavastia Proper
+77 Pirkanmaa
+77 Kymenlaakso
+77 South Karelia
+77 Southern Savonia
+77 North Karelia
+77 Finland Proper
+77 Satakunta
+77 Uusimaa
+78 Central
+78 Eastern
+78 Northern
+78 Western
+78 Rotuma
+79 Falkland Islands
+80 Martinique
+80 Guyane française
+80 La Réunion
+80 Mayotte
+80 Guadeloupe
+80 Ain
+80 Aisne
+80 Allier
+80 Alpes-de-Haute-Provence
+80 Alpes-Maritimes
+80 Ardèche
+80 Ardennes
+80 Ariège
+80 Aube
+80 Aude
+80 Aveyron
+80 Bas-Rhin
+80 Bouches-du-Rhône
+80 Calvados
+80 Cantal
+80 Charente
+80 Charente-Maritime
+80 Cher
+80 Corrèze
+80 Corse-du-Sud
+80 Côte-d'Or
+80 Côtes-d'Armor
+80 Creuse
+80 Deux-Sèvres
+80 Dordogne
+80 Doubs
+80 Drôme
+80 Essonne
+80 Eure
+80 Eure-et-Loir
+80 Finistère
+80 Gard
+80 Gers
+80 Gironde
+80 Haute-Rhin
+80 Haute-Corse
+80 Haute-Garonne
+80 Haute-Loire
+80 Haute-Marne
+80 Haute-Saône
+80 Haute-Savoie
+80 Haute-Vienne
+80 Hautes-Alpes
+80 Hautes-Pyrénées
+80 Hauts-de-Seine
+80 Hérault
+80 Ille-et-Vilaine
+80 Indre
+80 Indre-et-Loire
+80 Isère
+80 Jura
+80 Landes
+80 Loir-et-Cher
+80 Loire
+80 Loire-Atlantique
+80 Loiret
+80 Lot
+80 Lot-et-Garonne
+80 Lozère
+80 Maine-et-Loire
+80 Manche
+80 Marne
+80 Mayenne
+80 Meurthe-et-Moselle
+80 Meuse
+80 Morbihan
+80 Moselle
+80 Nièvre
+80 Nord
+80 Oise
+80 Orne
+80 Paris
+80 Pas-de-Calais
+80 Puy-de-Dôme
+80 Pyrénées-Atlantiques
+80 Pyrénées-Orientales
+80 Rhône
+80 Saône-et-Loire
+80 Sarthe
+80 Savoie
+80 Seien-et-Marne
+80 Seine-Maritime
+80 Seine-Saint-Denis
+80 Somme
+80 Tarn
+80 Tarn-et-Garonne
+80 Territoire de Belfort
+80 Val-d'Oise
+80 Val-de-Marne
+80 Var
+80 Vaucluse
+80 Vendée
+80 Vienne
+80 Vosges
+80 Yonne
+80 Yvelines
+81 Eysturoyar
+82 Pohnpei
+82 Chuuk
+82 Yap
+82 Kosrae
+83 Estuaire
+83 Ogooué-Ivindo
+83 Wouleu-Ntem
+83 Moyen-Ogooué
+83 Ngounié
+83 Nyanga
+83 Ogooué-Maritime
+83 Haut-Ogooué
+83 Ogooué-Lolo
+190 Gaza Strip
+84 East Ayrshire
+84 East Dunbartonshire
+84 East Renfrewshire
+84 Glasgow
+84 Inverclyde
+84 North Ayshire
+84 North Lanarkshire
+84 Renfrewshire
+84 South Ayrshire
+84 South Lanarkshire
+84 West Dunbartonshire
+84 Aberdeen
+84 Aberdeenshire
+84 Moray
+84 Falkirk
+84 Stirling
+84 Clackmannanshire
+84 Perthshire and Kinross
+84 Angus
+84 Dundee
+84 Fife
+84 East Lothian
+84 Edinburgh
+84 Midlothian
+84 West Lothian
+84 Scottish Borders
+84 Darlington
+84 Durham
+84 Hartlepool
+84 Middlesbrough
+84 Redcar and Cleveland
+84 Stockton-on-Tees
+84 Northumberland
+84 Hampshire
+84 Southampton
+84 Milton Keynes
+84 Gloucestershire
+84 Buckinghamshire
+84 Hertfordshire
+84 Bath and North East Somerset
+84 Bristol
+84 North Somerset
+84 South Gloucestershire
+84 Somerset
+84 Devon
+84 Bournemouth
+84 Dorset
+84 Poole
+84 Cambridgeshire
+84 Leicestershire
+84 Kingston upon Hull
+84 North East Lincolnshire
+84 North Lincolnshire
+84 Derby
+84 Derbyshire
+84 Barking and Dagenham
+84 Bexley
+84 Brent
+84 Bromley
+84 Camden
+84 Croydon
+84 Ealing
+84 Enfield
+84 Greenwich
+84 Hammersmith and Fulham
+84 Hounslow
+84 Islington
+84 Kensington and Chelsea
+84 Merton
+84 Redbridge
+84 Richmond upon Thames
+84 Sutton
+84 Tower Hamlets
+84 Waltham Forest
+84 Wandsworth
+84 Westminster
+84 Lincolnshire
+84 Belfast
+84 Derry
+84 Omagh
+84 Armagh
+84 Newry and Mourne
+84 Banbridge
+84 Craigavon
+84 Dungannon
+84 Lisburn
+84 Mid Ulster
+84 Antrim
+84 Magherafelt
+84 Ballymena
+84 Larne
+84 Carrickfergus
+84 Newtownabbey
+84 North Down
+84 Down
+84 Coleraine
+84 Ballymoney
+84 Limavady
+84 Castlereagh
+84 Carmarthenshire
+84 Ceredigion
+84 Pembrokeshire
+84 Halton
+84 Cornwall
+84 Powys
+84 Bridgend
+84 Caerphilly
+84 Merthyr Tydfil
+84 Rhondda, Cynon, Taff
+84 Cardiff
+84 Vale of Glamorgan
+84 Neath Port Talbot
+84 Swansea
+84 York
+84 Telford and Wrekin
+84 Blackburn with Darwen
+84 Lancashire
+84 East Riding of Yorkshire
+84 Denbighshire
+84 Flintshire
+84 Wrexham
+84 Anglesey
+84 Conwy
+84 Gwynedd
+84 Blaenau Gwent
+84 Monmouthshire
+84 Newport
+84 Torfaen
+84 Strabane
+84 Fermanagh
+84 Ards
+84 Dumfries and Galloway
+84 Cumbria
+84 North Yorkshire
+84 Plymouth
+84 Torbay
+84 Essex
+84 Suffolk
+84 Norfolk
+84 Brighton and Hove
+84 Havering
+84 Thurrock
+84 East Sussex
+84 Medway
+84 Southend-on-Sea
+84 Orkney
+84 Highland
+84 Argyll and Bute
+84 Shetland Islands
+84 West Sussex
+84 Northamptonshire
+84 Warwickshire
+84 Oxfordshire
+84 Luton
+84 Hillingdon
+84 Kingston upon Thames
+84 Surrey
+84 Swindon
+84 Wiltshire
+84 Isle of Wight
+84 Portsmouth
+84 Peterborough
+84 Leicester
+84 Rutland
+84 Nottingham
+84 Nottinghamshire
+84 Hackney
+84 Haringey
+84 Harrow
+84 Lambeth
+84 Lewisham
+84 Newham
+84 Southwark
+84 Eilean Siar
+84 Moyle
+84 Warrington
+84 Herefordshire
+84 Worcestershire
+84 Staffordshire
+84 Stoke-on-Trent
+84 Shropshire
+84 Kent
+84 City
+84 Newcastle upon Tyne
+84 North Tyneside
+84 South Tyneside
+84 Sunderland
+84 Gateshead
+84 Knowsley
+84 Sefton
+84 Liverpool
+84 Merseyside
+84 Blackpool
+84 Kirklees
+84 Calderdale
+84 Bradford
+84 Leeds
+84 Wakefield
+84 Salford
+84 Wigan
+84 Bolton
+84 Bury
+84 Rochdale
+84 Oldham
+84 Tameside
+84 Stockport
+84 Manchester
+84 Trafford
+84 Rotherham
+84 Sheffield
+84 Barnsley
+84 Doncaster
+84 Birmingham
+84 Sandwell
+84 Dudley
+84 Wolverhampton
+84 Walsall
+84 Solihull
+84 Coventry
+84 Central Bedfordshire
+84 Bedford
+84 Reading
+84 West Berkshire
+84 Wokingham
+84 Bracknell Forest
+84 Royal Borough of Windsor and Maidenhead
+84 Slough
+84 Barnet
+84 Cheshire East
+84 Cheshire West and Chester
+84 Halton
+84 Isles of Scilly
+85 Abkhazia
+85 Ajaria
+85 Guria
+85 Samegrelo-Zemo Svaneti
+85 Imereti
+85 Kakheti
+85 Mtskheta-Mtianeti
+85 Racha-Lechkhumi-Kvemo Svaneti
+85 Tbilisi
+85 Kvemo Kartli
+85 Samtskhe-Javakheti
+85 Shida Kartli
+86 Sark
+87 Northern
+87 Upper East
+87 Upper West
+87 Ashanti
+87 Brong Ahafo
+87 Central
+87 Eastern
+87 Western
+87 Greater Accra
+87 Volta
+88 Gibraltar
+89 Beyla
+89 Boffa
+89 Boke
+89 Conakry
+89 Coyah
+89 Dabola
+89 Dalaba
+89 Dinguiraye
+89 Dubréka
+89 Faranah
+89 Forécariah
+89 Fria
+89 Gaoual
+89 Guéckédou
+89 Kankan
+89 Kérouané
+89 Kindia
+89 Kissidougou
+89 Koubia
+89 Koundara
+89 Kouroussa
+89 Labé
+89 Lélouma
+89 Lola
+89 Macenta
+89 Mali
+89 Mamou
+89 Mandiana
+89 Nzérékoré
+89 Pita
+89 Siguiri
+89 Tougué
+89 Yomou
+89 Télimélé
+90 Central River
+90 Upper River
+90 Banjul
+90 Lower River
+90 West Coast
+90 North Bank
+91 Biombo
+91 Bissau
+91 Bolama
+91 Cacheu
+91 Oio
+91 Quinara
+91 Bafatá
+91 Gabú
+91 Tombali
+92 Annobón
+92 Centro Sur
+92 Kié-Ntem
+92 Litoral
+92 Wele-Nzás
+92 Bioko Norte
+92 Bioko Sur
+93 Ionioi Nisoi
+93 Attiki
+93 Peloponnisos
+93 Dytiki Ellada
+93 Dytiki Makedonia
+93 Thessalia
+93 Ipeiros
+93 Voreio Aigaio
+93 Stereá Elláda
+93 Kriti
+93 Kentriki Makedonia
+93 Ayion Oros
+93 Anatoliki Makedonia kai Thraki
+93 Notio Aigaio
+94 Carriacou and Petite Martinique
+94 Saint Andrew
+94 Saint David
+94 Saint George
+94 Saint John
+94 Saint Mark
+94 Saint Patrick
+95 Pituffik
+95 Kommuneqarfik Sermersooq
+95 Kommune Kujalleq
+95 Qeqqata Kommunia
+95 Nationalparken
+95 Qaasuitsup Kommunia
+96 Baja Verapaz
+96 Huehuetenango
+96 Petén
+96 Quezaltenango
+96 Retalhuleu
+96 San Marcos
+96 Alta Verapaz
+96 Chimaltenango
+96 Escuintla
+96 Guatemala
+96 Suchitepéquez
+96 Sacatepéquez
+96 Sololá
+96 Totonicapán
+96 El Progreso
+96 Santa Rosa
+96 Izabal
+96 Chiquimula
+96 Jalapa
+96 Jutiapa
+96 Zacapa
+96 Quiché
+97 Guam
+98 Mahaica-Berbice
+98 Potaro-Siparuni
+98 Upper Takutu-Upper Essequibo
+98 Upper Demerara-Berbice
+98 Barima-Waini
+98 Pomeroon-Supenaam
+98 East Berbice-Corentyne
+98 Demerara-Mahaica
+98 Essequibo Islands-West Demerara
+98 Cuyuni-Mazaruni
+99 Central and Western
+99 Wan Chai
+99 Eastern
+99 Southern
+99 Yau Tsim Mong
+99 Kowloon City
+99 Sham Shui Po
+99 Wong Tai Sin
+99 Kwun Tong
+99 Sai Kung
+99 Sha Tin
+99 Kwai Tsing
+99 Tsuen Wan
+99 Tuen Mun
+99 Yuen Long
+99 North
+99 Tai Po
+99 Islands
+100 Heard Island and McDonald Islands
+101 Atlántida
+101 Colón
+101 Francisco Morazán
+101 Gracias a Dios
+101 Islas de la Bahía
+101 Olancho
+101 Yoro
+101 Valle
+101 Comayagua
+101 Cortés
+101 Intibucá
+101 La Paz
+101 Santa Bárbara
+101 Copán
+101 Lempira
+101 Ocotepeque
+101 Choluteca
+101 El Paraíso
+102 Dubrovacko-Neretvanska
+102 Šibensko-Kninska
+102 Splitsko-Dalmatinska
+102 Zadarska
+102 Krapinsko-Zagorska
+102 Karlovacka
+102 Licko-Senjska
+102 Primorsko-Goranska
+102 Sisacko-Moslavacka
+102 Zagrebacka
+102 Grad Zagreb
+102 Istarska
+102 Brodsko-Posavska
+102 Osjecko-Baranjska
+102 Brodsko-Posavska
+102 Vukovarsko-Srijemska
+102 Viroviticko-Podravska
+102 Bjelovarsko-bilogorska
+102 Koprivničko-Križevačka
+102 Medimurska
+102 Varaždinska
+103 Grand'Anse
+103 Nippes
+103 Nord-Ouest
+103 Sud
+103 L'Artibonite
+103 Centre
+103 Nord-Est
+103 Nord
+103 Ouest
+103 Sud-Est
+104 Vas
+104 Baranya
+104 Gyor-Moson-Sopron
+104 Somogy
+104 Veszprém
+104 Zala
+104 Budapest
+104 Bács-Kiskun
+104 Fejér
+104 Komárom-Esztergom
+104 Pest
+104 Tolna
+104 Nógrád
+104 Borsod-Abaúj-Zemplén
+104 Szabolcs-Szatmár-Bereg
+104 Békés
+104 Csongrád
+104 Hajdú-Bihar
+104 Heves
+104 Jász-Nagykun-Szolnok
+104 Szombathely
+104 Sopron
+104 Gyôr
+104 Tatabánya
+104 Érd
+104 Székesfehérvár
+104 Veszprém
+104 Zalaegerszeg
+104 Nagykanizsa
+104 Kaposvár
+104 Pécs
+104 Szekszárd
+104 Kecskemét
+104 Szeged
+104 Hódmezôvásárhely
+104 Szolnok
+104 Békéscsaba
+104 Eger
+104 Salgótarján
+104 Miskolc
+104 Nyíregyháza
+104 Debrecen
+104 Dunaújváros
+105 Aceh
+105 Kalimantan Timur
+105 Jawa Barat
+105 Jawa Tengah
+105 Bengkulu
+105 Banten
+105 Jakarta Raya
+105 Kalimantan Barat
+105 Lampung
+105 Sumatera Selatan
+105 Bangka-Belitung
+105 Bali
+105 Jawa Timur
+105 Kalimantan Selatan
+105 Nusa Tenggara Timur
+105 Sulawesi Selatan
+105 Sulawesi Barat
+105 Kepulauan Riau
+105 Gorontalo
+105 Jambi
+105 Kalimantan Tengah
+105 Papua Barat
+105 Sumatera Utara
+105 Riau
+105 Sulawesi Utara
+105 Maluku Utara
+105 Sumatera Barat
+105 Yogyakarta
+105 Maluku
+105 Nusa Tenggara Barat
+105 Sulawesi Tenggara
+105 Sulawesi Tengah
+105 Papua
+106 Isle of Man
+107 Telangana
+107 Ladakh
+107 Chandigarh
+107 Delhi
+107 Himachal Pradesh
+107 Haryana
+107 Jammu and Kashmir
+107 Andhra Pradesh
+107 Kerala
+107 Lakshadweep
+107 Odisha
+107 Dadra and Nagar Haveli and Daman and Diu
+107 Karnataka
+107 Maharashtra
+107 Andaman and Nicobar
+107 Assam
+107 Manipur
+107 Nagaland
+107 Meghalaya
+107 Punjab
+107 Rajasthan
+107 Uttar Pradesh
+107 Uttarakhand
+107 Jharkhand
+107 West Bengal
+107 Bihar
+107 Sikkim
+107 Chhattisgarh
+107 Madhya Pradesh
+107 Puducherry
+107 Tamil Nadu
+107 Gujarat
+107 Goa
+107 Arunachal Pradesh
+107 Mizoram
+107 Tripura
+108 Cocos (Keeling) Islands
+108 Christmas Island
+109 British Indian Ocean Territory
+110 Waterford
+110 Monaghan
+110 Galway
+110 Cork
+110 Limerick
+110 Waterford
+110 South Tipperary
+110 South Dublin
+110 Fingal
+110 Dublin
+110 Dún Laoghaire–Rathdown
+110 Louth
+110 Galway
+110 Mayo
+110 Meath
+110 Offaly
+110 Westmeath
+110 Wexford
+110 Wicklow
+110 Kildare
+110 Kilkenny
+110 Laoighis
+110 North Tipperary
+110 Kerry
+110 Limerick
+110 Roscommon
+110 Sligo
+110 Donegal
+110 Leitrim
+110 Longford
+110 Clare
+110 Carlow
+110 Cork
+110 Cavan
+111 Kohgiluyeh and Buyer Ahmad
+111 Bushehr
+111 Esfahan
+111 Fars
+111 Golestan
+111 Mazandaran
+111 Semnan
+111 Tehran
+111 Yazd
+111 Chahar Mahall and Bakhtiari
+111 Khuzestan
+111 Lorestan
+111 Ilam
+111 Hormozgan
+111 Ardebil
+111 Markazi
+111 Qom
+111 Hamadan
+111 Zanjan
+111 Qazvin
+111 West Azarbaijan
+111 East Azarbaijan
+111 Kermanshah
+111 Gilan
+111 Kordestan
+111 South Khorasan
+111 Razavi Khorasan
+111 North Khorasan
+111 Sistan and Baluchestan
+111 Kerman
+111 Alborz
+112 Dihok
+112 At-Ta'mim
+112 Arbil
+112 Ninawa
+112 Sala ad-Din
+112 An-Najaf
+112 Karbala'
+112 Baghdad
+112 Al-Basrah
+112 Al-Muthannia
+112 Al-Qādisiyyah
+112 Dhi-Qar
+112 Maysan
+112 Wasit
+112 As-Sulaymaniyah
+112 Diyala
+112 Al-Anbar
+112 Babil
+113 Reykjavík
+113 Vestfirðir
+113 Austurland
+113 Norðurland vestra
+113 Norðurland eystra
+113 Suðurnes
+113 Suðurland
+113 Höfuðborgarsvæði
+113 Vesturland
+114 HaDarom
+114 Haifa
+114 HaMerkaz
+114 HaZafon
+114 Tel Aviv
+114 Jerusalem
+115 Modena
+115 Reggio Emilia
+115 Parma
+115 Piacenza
+115 Bologna
+115 Ferrara
+115 Ravenna
+115 Forlì-Cesena
+115 Rimini
+115 Genova
+115 Savona
+115 Imperia
+115 La Spezia
+115 Carbonia-Iglesias
+115 Medio Campidano
+115 Oristrano
+115 Sassari
+115 Olbia-Tempio
+115 Nuoro
+115 Ogliastra
+115 Cagliari
+115 Grosseto
+115 Livorno
+115 Pisa
+115 Massa-Carrara
+115 Lucca
+115 Pistoia
+115 Prato
+115 Firenze
+115 Arezzo
+115 Siena
+115 Matera
+115 Potenza
+115 Cosenza
+115 Crotene
+115 Catanzaro
+115 Vibo Valentia
+115 Reggio Calabria
+115 Caserta
+115 Napoli
+115 Benevento
+115 Avellino
+115 Salerno
+115 Campobasso
+115 Isernia
+115 Bari
+115 Foggia
+115 Barletta-Andria Trani
+115 Brindisi
+115 Lecce
+115 Taranto
+115 Trapani
+115 Palermo
+115 Messina
+115 Enna
+115 Catania
+115 Siracusa
+115 Ragusa
+115 Caltanissetta
+115 Agrigento
+115 Pescara
+115 Teramo
+115 L'Aquila
+115 Chieti
+115 Roma
+115 Viterbo
+115 Rieti
+115 Frosinone
+115 Latina
+115 Ancona
+115 Pesaro e Urbino
+115 Macerata
+115 Fermo
+115 Ascoli Piceno
+115 Perugia
+115 Terni
+115 Turin
+115 Biella
+115 Vercelli
+115 Verbano-Cusio-Ossola
+115 Novara
+115 Alessandria
+115 Asti
+115 Cuneo
+115 Aoste
+115 Bergamo
+115 Sondrio
+115 Brescia
+115 Mantova
+115 Cremona
+115 Lodi
+115 Pavia
+115 Milano
+115 Varese
+115 Como
+115 Lecco
+115 Monza e Brianza
+115 Udine
+115 Pordenone
+115 Gorizia
+115 Trieste
+115 Bozen
+115 Trento
+115 Venezia
+115 Rovigo
+115 Padova
+115 Verona
+115 Vicenza
+115 Treviso
+115 Belluno
+116 Clarendon
+116 Hanover
+116 Manchester
+116 Saint Elizabeth
+116 Saint James
+116 Trelawny
+116 Westmoreland
+116 Kingston
+116 Portland
+116 Saint Ann
+116 Saint Catherine
+116 Saint Mary
+116 Saint Andrew
+116 Saint Thomas
+117 Jersey
+118 Aqaba
+118 Mafraq
+118 Amman
+118 Tafilah
+118 Ma`an
+118 Irbid
+118 Ajlun
+118 Jarash
+118 Balqa
+118 Madaba
+118 Karak
+118 Zarqa
+119 Hiroshima
+119 Okayama
+119 Shimane
+119 Tottori
+119 Yamaguchi
+119 Saga
+119 Fukuoka
+119 Kumamoto
+119 Miyazaki
+119 Ehime
+119 Kagawa
+119 Kōchi
+119 Ōita
+119 Tokushima
+119 Aichi
+119 Gifu
+119 Ishikawa
+119 Mie
+119 Nagano
+119 Shizuoka
+119 Toyama
+119 Hokkaidō
+119 Fukui
+119 Hyōgo
+119 Kyōto
+119 Nara
+119 Ōsaka
+119 Shiga
+119 Wakayama
+119 Chiba
+119 Ibaraki
+119 Kanagawa
+119 Saitama
+119 Tochigi
+119 Tokyo
+119 Yamanashi
+119 Akita
+119 Aomori
+119 Fukushima
+119 Iwate
+119 Miyagi
+119 Niigata
+119 Yamagata
+119 Nagasaki
+119 Kagoshima
+119 Okinawa
+119 Gunma
+120 Baykonur lease in Qyzylorda
+121 Kashmir
+122 Aqtöbe
+122 Qostanay
+122 Qyzylorda
+122 Atyrau
+122 West Kazakhstan
+122 Aqmola
+122 Qaraghandy
+122 North Kazakhstan
+122 Pavlodar
+122 East Kazakhstan
+122 Almaty
+122 Mangghystau
+122 South Kazakhstan
+122 Zhambyl
+122 Almaty City
+122 Astana
+123 Coast
+123 Central
+123 Nairobi
+123 Nyanza
+123 Eastern
+123 Rift Valley
+123 Western
+123 North-Eastern
+124 Bishkek
+124 Chuy
+124 Ysyk-Köl
+124 Naryn
+124 Batken
+124 Jalal-Abad
+124 Talas
+124 Osh
+125 Bântéay Méanchey
+125 Batdâmbâng
+125 Kaôh Kong
+125 Pouthisat
+125 Siemréab
+125 Otdar Mean Chey
+125 Krong Pailin
+125 Kâmpóng Cham
+125 Kâmpóng Chhnang
+125 Kândal
+125 Kâmpóng Spœ
+125 Kâmpóng Thum
+125 Phnom Penh
+125 Prey Vêng
+125 Preah Vihéar
+125 Stœng Trêng
+125 Krâchéh
+125 Môndól Kiri
+125 Rôtânôkiri
+125 Kâmpôt
+125 Kep
+125 Krong Preah Sihanouk
+125 Svay Rieng
+125 Takêv
+126 Kiribati
+127 Christ Church Nichola Town
+127 Saint Anne Sandy Point
+127 Saint George Basseterre
+127 Saint George Gingerland
+127 Saint James Windward
+127 Saint John Capesterre
+127 Saint John Figtree
+127 Saint Mary Cayon
+127 Saint Paul Capesterre
+127 Saint Paul Charlestown
+127 Saint Peter Basseterre
+127 Saint Thomas Lowland
+127 Saint Thomas Middle Island
+127 Trinity Palmetto Point
+128 North Chungcheong
+128 Incheon
+128 Gangwon
+128 Seoul
+128 Gyeonggi
+128 North Jeolla
+128 Gwangju
+128 South Chungcheong
+128 Daejeon
+128 Daegu
+128 South Gyeongsang
+128 South Jeolla
+128 Busan
+128 Ulsan
+128 North Gyeongsang
+128 Jeju
+128 Sejong
+129 Peć
+129 Istok
+129 Klina
+129 Dečani
+129 Đakovica
+129 Orahovac
+129 Zvečan
+129 Leposavić
+129 Kosovska Mitrovica
+129 Vučitrn
+129 Srbica
+129 Zubin Potok
+129 Kosovo Polje
+129 Glogovac
+129 Obilić
+129 Podujevo
+129 Priština
+129 Lipljan
+129 Gnjilane
+129 Vitina
+129 Novo Brdo
+129 Kosovska Kamenica
+129 Prizren
+129 Dragaš
+129 Suva Reka
+129 Mališevo
+129 Štimlje
+129 Uroševac
+129 Štrpce
+129 Kačanik
+130 Al Asimah
+130 Al Farwaniyah
+130 Al Ahmadi
+130 Mubarak Al-Kabeer
+130 Al Jahrah
+130 Hawalli
+131 Bokeo
+131 Louang Namtha
+131 Xaignabouri
+131 Champasak
+131 Saravan
+131 Savannakhét
+131 Vientiane [prefecture]
+131 Vientiane
+131 Xiangkhoang
+131 Houaphan
+131 Louangphrabang
+131 Oudômxai
+131 Phôngsali
+131 Bolikhamxai
+131 Khammouan
+131 Attapu
+131 Xékong
+132 Beqaa
+132 North Lebanon
+132 Beirut
+132 Mount Lebanon
+132 An Nabatiyah
+132 South Lebanon
+133 River Gee
+133 Gbapolu
+133 Grand Kru
+133 Maryland
+133 Sinoe
+133 Bomi
+133 Bong
+133 Grand Bassa
+133 Grand Cape Mount
+133 Lofa
+133 Montserrado
+133 Margibi
+133 Nimba
+133 River Cess
+133 Grand Gedeh
+134 Ghadamis
+134 Al Jufrah
+134 Al Kufrah
+134 Al Marqab
+134 Ash Shati'
+134 Ghat
+134 Murzuq
+134 Misratah
+134 Sabha
+134 Al Jifarah
+134 An Nuqat al Khams
+134 Az Zawiyah
+134 Mizdah
+134 Tajura' wa an Nawahi al Arba
+134 Al Marj
+134 Al Jabal al Akhdar
+134 Ajdabiya
+134 Benghazi
+134 Surt
+134 Al Qubbah
+134 Al Butnan
+134 Wadi al Hayaa
+135 Anse-la-Raye
+135 Castries
+135 Choiseul
+135 Dauphin
+135 Dennery
+135 Gros Islet
+135 Laborie
+135 Micoud
+135 Praslin
+135 Soufrière
+135 Vieux Fort
+136 Triesenberg
+136 Triesen
+136 Balzers
+136 Vaduz
+136 Schaan
+136 Gamprin
+136 Ruggell
+136 Schellenberg
+136 Mauren
+136 Planken
+136 Eschen
+137 Mahanuvara
+137 Mātale
+137 Nuvara Ĕliya
+137 Ampāra
+137 Maḍakalapuva
+137 Pŏḷŏnnaruva
+137 Trikuṇāmalaya
+137 Anurādhapura
+137 Vavuniyāva
+137 Mannārama
+137 Mulativ
+137 Yāpanaya
+137 Kilinŏchchi
+137 Kuruṇægala
+137 Puttalama
+137 Ratnapura
+137 Gālla
+137 Hambantŏṭa
+137 Mātara
+137 Badulla
+137 Mŏṇarāgala
+137 Kægalla
+137 Kŏḷamba
+137 Gampaha
+137 Kaḷutara
+138 Berea
+138 Maseru
+138 Mohale's Hoek
+138 Quthing
+138 Butha-Buthe
+138 Leribe
+138 Mokhotlong
+138 Qacha's Nek
+138 Thaba-Tseka
+138 Mafeteng
+139 Alytaus
+139 Kauno
+139 Marijampoles
+139 Panevezio
+139 Šiauliai
+139 Taurages
+139 Utenos
+139 Vilniaus
+139 Klaipedos
+139 Telšiai
+140 Diekirch
+140 Grevenmacher
+140 Luxembourg
+141 Balvu
+141 Kraslavas
+141 Ludzas
+141 Rezeknes
+141 Saldus
+141 Aluksne
+141 Valkas
+141 Bauska
+141 Cesu
+141 Daugavpils
+141 Dobele
+141 Gulbene
+141 Jelgava
+141 Jekabpils
+141 Limbaži
+141 Madona
+141 Ogre
+141 Preilu
+141 Talsi
+141 Tukums
+141 Valmiera
+141 Riga
+141 Liepāja
+141 Jelgava
+141 Daugavpils
+141 Rezekne
+141 Ventspils
+141 Kuldigas
+141 Alsungas
+141 Brocenu
+141 Skrundas
+141 Vainodes
+141 Aizputes
+141 Priekules
+141 Grobinas
+141 Nicas
+141 Rucavas
+141 Pavilostas
+141 Durbes
+141 Dundagas
+141 Rojas
+141 Mersraga
+141 Neretas
+141 Jekabpils
+141 Krustpils
+141 Salas
+141 Plavinu
+141 Kokneses
+141 Aizkraukles
+141 Skriveru
+141 Jaunjelgavas
+141 Viesites
+141 Aknistes
+141 Vecumnieku
+141 Iecavas
+141 Ozolnieku
+141 Rundales
+141 Tervetes
+141 Auces
+141 Rugaju
+141 Vilakas
+141 Baltinavas
+141 Karsavas
+141 Ciblas
+141 Zilupes
+141 Dagdas
+141 Aglonas
+141 Ilukstes
+141 Livanu
+141 Varkavas
+141 Riebinu
+141 Vilanu
+141 Ādaži
+141 Alojas
+141 Babites
+141 Baldones
+141 Carnikavas
+141 Engures
+141 Garkalnes
+141 Ikskiles
+141 Incukalna
+141 Jaunpils
+141 Jurmala
+141 Kandavas
+141 Keguma
+141 Kekavas
+141 Krimuldas
+141 Lielvardes
+141 Malpils
+141 Marupes
+141 Olaines
+141 Ropazu
+141 Salacgrivas
+141 Salaspils
+141 Saulkrastu
+141 Sejas
+141 Siguldas
+141 Stopinu
+141 Amatas
+141 Apes
+141 Beverinas
+141 Burtnieku
+141 Cesvaines
+141 Erglu
+141 Jaunpiebalgas
+141 Kocenu
+141 Ligatnes
+141 Lubanas
+141 Mazsalacas
+141 Nauksenu
+141 Pargaujas
+141 Priekulu
+141 Strencu
+141 Rujienas
+141 Vecpiebalgas
+141 Smiltenes
+141 Raunas
+141 Varaklanu
+141 Ventspils
+142 Macau
+143 St. Martin
+144 Tanger - Tétouan
+144 Fès - Boulemane
+144 Taza - Al Hoceima - Taounate
+144 Gharb - Chrarda - Béni Hssen
+144 Chaouia - Ouardigha
+144 Grand Casablanca
+144 Rabat - Salé - Zemmour - Zaer
+144 Meknès - Tafilalet
+144 Tadla - Azilal
+144 Oriental
+144 Souss - Massa - Draâ
+144 Marrakech - Tensift - Al Haouz
+144 Doukkala - Abda
+144 Laâyoune - Boujdour - Sakia El Hamra
+144 Guelmim - Es-Semara
+144 Oued el Dahab
+145 Monaco
+146 Briceni
+146 Donduseni
+146 Edineţ
+146 Ocniţa
+146 Rîşcani
+146 Bălţi
+146 Drochia
+146 Făleşti
+146 Glodeni
+146 Sîngerei
+146 Ungheni
+146 Cahul
+146 Taraclia
+146 Comrat
+146 Chişinău
+146 Stîngă Nistrului
+146 Anenii Noi
+146 Basarabeasca
+146 Cantemir
+146 Călărași
+146 Cimişlia
+146 Criuleni
+146 Floreşti
+146 Grigoriopol
+146 Transnistria
+146 Hîncesti
+146 Ialoveni
+146 Leova
+146 Nisporeni
+146 Orhei
+146 Rezina
+146 Rezina
+146 Şoldăneşti
+146 Străşeni
+146 Teleneşti
+146 Causeni
+146 Bender
+146 Ștefan Vodă
+146 Camenca
+146 Soroca
+147 Alaotra-Mangoro
+147 Amoron'i Mania
+147 Analamanga
+147 Analanjirofo
+147 Androy
+147 Anosy
+147 Atsimo-Andrefana
+147 Atsimo-Atsinanana
+147 Atsinanana
+147 Betsiboka
+147 Boeny
+147 Bongolava
+147 Diana
+147 Haute Matsiatra
+147 Ihorombe
+147 Itasy
+147 Melaky
+147 Menabe
+147 Sava
+147 Sofia
+147 Vakinankaratra
+147 Vatovavy-Fitovinany
+148 Haa Alifu
+148 Haa Dhaalu
+148 Shaviyani
+148 Raa
+148 Noonu
+148 Baa
+148 Lhaviyani
+148 Kaafu
+148 Alifu Alifu
+148 Alifu Dhaalu
+148 Faafu
+148 Malé
+148 Vaavu
+148 Meemu
+148 Dhaalu
+148 Thaa
+148 Laamu
+148 Gaafu Alifu
+148 Gaafu Dhaalu
+148 Gnaviyani
+148 Addu
+149 Baja California
+149 Baja California Sur
+149 Coahuila
+149 Chihuahua
+149 Durango
+149 Sinaloa
+149 Sonora
+149 Zacatecas
+149 Nuevo León
+149 San Luis Potosí
+149 Tamaulipas
+149 Aguascalientes
+149 Colima
+149 Jalisco
+149 Michoacán
+149 Nayarit
+149 Campeche
+149 Oaxaca
+149 Puebla
+149 Tabasco
+149 Tlaxcala
+149 Distrito Federal
+149 Guanajuato
+149 Guerrero
+149 Hidalgo
+149 México
+149 Morelos
+149 Querétaro
+149 Veracruz
+149 Chiapas
+149 Quintana Roo
+149 Yucatán
+150 Railik Chain
+150 Ratak Chain
+151 Resen
+151 Vevčani
+151 Bitola
+151 Demir Hisar
+151 Ohrid
+151 Debarca
+151 Skopje
+151 Plasnica
+151 Prilep
+151 Probištip
+151 Radoviš
+151 Kriva Palanka
+151 Rosoman
+151 Saraj
+151 Sopište
+151 Staro Nagoričane
+151 Štip
+151 Studeničani
+151 Čair
+151 Sveti Nikole
+151 Veles
+151 Vraneštica
+151 Zelenikovo
+151 Želino
+151 Aračinovo
+151 Lipkovo
+151 Butel
+151 Čaška
+151 Centar
+151 Zrnovci
+151 Češinovo-Obleševo
+151 Čučer Sandevo
+151 Demir Kapija
+151 Dolneni
+151 Gazi Baba
+151 Gradsko
+151 Lozovo
+151 Konče
+151 Ilinden
+151 Karbinci
+151 Karpoš
+151 Kavadartsi
+151 Aerodrom
+151 Kisela Voda
+151 Kočani
+151 Kratovo
+151 Krivogaštani
+151 Kruševo
+151 Kumanovo
+151 Brod
+151 Mogila
+151 Negotino
+151 Novaci
+151 Gjorče Petrov
+151 Zajas
+151 Centar župa
+151 Debar
+151 Drugovo
+151 Kičevo
+151 Mavrovo and Rostusa
+151 Oslomej
+151 Tearce
+151 Tetovo
+151 Vrapcište
+151 Bogovinje
+151 Brvenica
+151 Gostivar
+151 Jegunovce
+151 Strumitsa
+151 Valandovo
+151 Vasilevo
+151 Bogdanci
+151 Bosilovo
+151 Gevgelija
+151 Novo Selo
+151 Dojran
+151 Vinica
+151 Berovo
+151 Delčevo
+151 Makedonska Kamenica
+151 Pehčevo
+151 Struga
+151 Rankovce
+151 Šuto Orizari
+152 Timbuktu
+152 Kidal
+152 Gao
+152 Bamako
+152 Kayes
+152 Sikasso
+152 Mopti
+152 Ségou
+152 Koulikoro
+153 Attard
+153 Mdina
+153 Mtarfa
+153 Rabat
+153 Mġarr
+153 Mellieħa
+153 San Pawl il-Bahar
+153 Mosta
+153 Naxxar
+153 Lija
+153 Balzan
+153 Iklin
+153 Għargħur
+153 Swieqi
+153 Pembroke
+153 San Giljan
+153 Sliema
+153 San Ġwann
+153 Gżira
+153 Birkirkara
+153 Msida
+153 Ta' Xbiex
+153 Pietà
+153 Santa Venera
+153 Ħamrun
+153 Qormi
+153 Żebbuġ
+153 Dingli
+153 Siġġiewi
+153 Valletta
+153 Kalkara
+153 Birgu
+153 Xgħajra
+153 Isla
+153 Floriana
+153 Cospicua
+153 Żabbar
+153 Marsa
+153 Paola
+153 Fgura
+153 Tarxien
+153 Żejtun
+153 Marsaskala
+153 Marsaxlokk
+153 Luqa
+153 Santa Luċija
+153 Gudja
+153 Għaxaq
+153 Birżebbuġa
+153 Mqabba
+153 Kirkop
+153 Safi
+153 Qrendi
+153 Żurrieq
+153 San Lawrenz
+153 Għarb
+153 Għasri
+153 Żebbuġ
+153 Xagħra
+153 Nadur
+153 Qala
+153 Kerċem
+153 Victoria
+153 Fontana, Gozo
+153 Munxar
+153 Sannat
+153 Xewkija
+153 Għajnsielem
+154 Kayah
+154 Kayin
+154 Mandalay
+154 Bago
+154 Yangon
+154 Mon
+154 Rakhine
+154 Chin
+154 Ayeyarwady
+154 Magway
+154 Shan
+154 Tanintharyi
+154 Kachin
+154 Sagaing
+155 Bar
+155 Ulcinj
+155 Budva
+155 Cetinje
+155 Rožaje
+155 Plav
+155 Herceg Novi
+155 Kotor
+155 Andrijevica
+155 Berane
+155 Bijelo Polje
+155 Danilovgrad
+155 Kolašin
+155 Mojkovac
+155 Nikšic
+155 Plužine
+155 Pljevlja
+155 Podgorica
+155 Tivat
+155 Šavnik
+155 Žabljak
+156 Bayan-Ölgiy
+156 Dornogovi
+156 Ömnögovi
+156 Hentiy
+156 Arhangay
+156 Bayanhongor
+156 Dzavhan
+156 Govi-Altay
+156 Hovd
+156 Hövsgöl
+156 Uvs
+156 Bulgan
+156 Orhon
+156 Dundgovi
+156 Selenge
+156 Övörhangay
+156 Darhan-Uul
+156 Töv
+156 Govĭ-Sümber
+156 Ulaanbaatar
+156 Dornod
+156 Sühbaatar
+157 Rota
+157 Tinian
+157 Saipan
+157 Northern Islands
+158 Tete
+158 Manica
+158 Cabo Delgado
+158 Niassa
+158 Nampula
+158 Gaza
+158 Sofala
+158 Zambezia
+158 Inhambane
+158 Maputo
+158 Maputo
+159 Tiris Zemmour
+159 Brakna
+159 Dakhlet Nouadhibou
+159 Inchiri
+159 Nouakchott
+159 Trarza
+159 Assaba
+159 Guidimaka
+159 Gorgol
+159 Adrar
+159 Hodh ech Chargui
+159 Hodh el Gharbi
+159 Tagant
+160 Saint Anthony
+160 Saint Georges
+160 Saint Peter
+161 Agaléga
+161 Beau Bassin-Rose Hill
+161 Curepipe
+161 Flacq
+161 Grand Port
+161 Moka
+161 Pamplemousses
+161 Plaines Wilhems
+161 Port Louis
+161 Port Louis city
+161 Quatre Bornes
+161 Rivière du Rempart
+161 Rivière Noire
+161 Rodrigues
+161 Savanne
+161 Vacoas-Phoenix
+162 Chitipa
+162 Chitipa
+162 Kasungu
+162 Mzimba
+162 Nkhata Bay
+162 Nkhotakota
+162 Rumphi
+162 Machinga
+162 Dedza
+162 Dowa
+162 Lilongwe
+162 Mangochi
+162 Mchinji
+162 Ntcheu
+162 Ntchisi
+162 Salima
+162 Balaka
+162 Chikwawa
+162 Chiradzulu
+162 Thyolo
+162 Nsanje
+162 Zomba
+162 Blantyre
+162 Mwanza
+162 Mulanje
+162 Phalombe
+162 Likoma
+162 Neno
+163 Perak
+163 Pulau Pinang
+163 Kedah
+163 Perlis
+163 Johor
+163 Kelantan
+163 Melaka
+163 Negeri Sembilan
+163 Pahang
+163 Selangor
+163 Terengganu
+163 Sabah
+163 Sarawak
+163 Kuala Lumpur
+163 Putrajaya
+163 Labuan
+164 Karas
+164 Hardap
+164 Khomas
+164 Kunene
+164 Erongo
+164 Otjozondjupa
+164 Omusati
+164 Oshana
+164 Ohangwena
+164 Omaheke
+164 Kavango
+164 Oshikoto
+164 Caprivi
+165 Îles Loyauté
+165 Sud
+165 Nord
+166 Tillabéri
+166 Diffa
+166 Agadez
+166 Maradi
+166 Zinder
+166 Dosso
+166 Niamey
+166 Tahoua
+167 Norfolk Island
+168 Borno
+168 Abia
+168 Akwa Ibom
+168 Imo
+168 Rivers
+168 Bayelsa
+168 Benue
+168 Cross River
+168 Taraba
+168 Kwara
+168 Lagos
+168 Niger
+168 Ogun
+168 Ondo
+168 Ekiti
+168 Osun
+168 Oyo
+168 Anambra
+168 Bauchi
+168 Gombe
+168 Delta
+168 Edo
+168 Enugu
+168 Ebonyi
+168 Kaduna
+168 Kogi
+168 Plateau
+168 Nassarawa
+168 Jigawa
+168 Kano
+168 Katsina
+168 Sokoto
+168 Zamfara
+168 Yobe
+168 Kebbi
+168 Adamawa
+168 Federal Capital Territory
+169 Rivas
+169 Rio San Juan
+169 Atlántico Sur
+169 Carazo
+169 Granada
+169 Jinotega
+169 Atlántico Norte
+169 León
+169 Managua
+169 Masaya
+169 Chinandega
+169 Estelí
+169 Madriz
+169 Matagalpa
+169 Nueva Segovia
+169 Boaco
+169 Chontales
+170 Niue
+171 Noord-Brabant
+171 Utrecht
+171 Zuid-Holland
+171 Noord-Holland
+171 Saba
+171 St. Eustatius
+171 Bonaire
+171 Drenthe
+171 Friesland
+171 Gelderland
+171 Groningen
+171 Limburg
+171 Overijssel
+171 Flevoland
+171 Zeeland
+172 Finnmark
+172 Nordland
+172 Troms
+172 Svalbard
+172 Møre og Romsdal
+172 Sør-Trøndelag
+172 Aust-Agder
+172 Hordaland
+172 Rogaland
+172 Sogn og Fjordane
+172 Vest-Agder
+172 Akershus
+172 Buskerud
+172 Hedmark
+172 Oppland
+172 Oslo
+172 Telemark
+172 Vestfold
+172 Østfold
+172 Nord-Trøndelag
+173 Gandaki
+173 Bheri
+173 Dhawalagiri
+173 Karnali
+173 Lumbini
+173 Mahakali
+173 Seti
+173 Bagmati
+173 Janakpur
+173 Narayani
+173 Sagarmatha
+173 Bhojpur
+173 Mechi
+173 Rapti
+174 Buada
+174 Boe
+174 Aiwo
+174 Denigomodu
+174 Nibok
+174 Uaboe
+174 Baiti
+174 Ewa
+174 Anetan
+174 Anabar
+174 Ijuw
+174 Anibare
+174 Meneng
+174 Yaren
+175 Manawatu-Wanganui
+175 Gisborne District
+175 Hawke's Bay
+175 Auckland
+175 Bay of Plenty
+175 Canterbury
+175 Marlborough District
+175 Nelson City
+175 Tasman District
+175 Northland
+175 Taranaki
+175 West Coast
+175 Otago
+175 Southland
+175 Waikato
+175 Wellington
+175 Chatham Islands Territory
+175 Kermadec Islands
+175 Tokelau
+175 Three Kings Islands
+175 Antipodes Islands
+175 Campbell Islands
+175 Auckland Islands
+175 The Snares
+176 Ad Dakhliyah
+176 Al Wusta
+176 Ash Sharqiyah South
+176 Dhofar
+176 Al Dhahira
+176 Al Batnah North
+176 Musandam
+176 Muscat
+176 Al Buraymi
+176 Ash Sharqiyah North
+176 Al Batnah South
+177 Baluchistan
+177 Azad Kashmir
+177 F.C.T.
+177 Northern Areas
+177 F.A.T.A.
+177 Punjab
+177 Sind
+177 K.P.
+178 Chiriquí
+178 Coclé
+178 Colón
+178 Herrera
+178 Los Santos
+178 Panama
+178 Veraguas
+178 Darién
+178 Kuna Yala
+178 Bocas del Toro
+178 Ngöbe Buglé
+178 Emberá
+179 Pitcairn Islands
+180 Callao
+180 Lambayeque
+180 Piura
+180 Tumbes
+180 Apurímac
+180 Arequipa
+180 Cusco
+180 Madre de Dios
+180 Puno
+180 Moquegua
+180 Tacna
+180 Áncash
+180 Cajamarca
+180 Huánuco
+180 La Libertad
+180 Pasco
+180 San Martín
+180 Ucayali
+180 Amazonas
+180 Loreto
+180 Ayacucho
+180 Lima Province
+180 Huancavelica
+180 Ica
+180 Junín
+180 Lima
+45 Paracel Islands
+181 Spratly Islands
+182 Tawi-Tawi
+182 Bohol
+182 Cebu
+182 Negros Oriental
+182 Siquijor
+182 Negros Occidental
+182 Basilan
+182 Zamboanga del Norte
+182 Zamboanga Sibugay
+182 Zamboanga del Sur
+182 Misamis Occidental
+182 Sulu
+182 Aklan
+182 Antique
+182 Capiz
+182 Iloilo
+182 Guimaras
+182 Palawan
+182 Romblon
+182 Albay
+182 Camarines Norte
+182 Camarines Sur
+182 Catanduanes
+182 Masbate
+182 Sorsogon
+182 Abra
+182 Batanes
+182 Cagayan
+182 Apayao
+182 Ilocos Norte
+182 Ilocos Sur
+182 Aurora
+182 Isabela
+182 Ifugao
+182 Mountain Province
+182 Nueva Vizcaya
+182 Quirino
+182 Bataan
+182 Tarlac
+182 Nueva Ecija
+182 Pampanga
+182 Benguet
+182 Zambales
+182 La Union
+182 Pangasinan
+182 Cavite
+182 Batangas
+182 Bulacan
+182 Laguna
+182 Rizal
+182 Marinduque
+182 Mindoro Occidental
+182 Mindoro Oriental
+182 Quezon
+182 Lanao del Norte
+182 Lanao del Sur
+182 Maguindanao
+182 Cotabato
+182 Sultan Kudarat
+182 Biliran
+182 Eastern Samar
+182 Leyte
+182 Samar
+182 Southern Leyte
+182 Northern Samar
+182 Agusan del Norte
+182 Agusan del Sur
+182 Bukidnon
+182 Camiguin
+182 Davao del Norte
+182 Compostela Valley
+182 Surigao del Norte
+182 Surigao del Sur
+182 Misamis Oriental
+182 Davao del Sur
+182 Davao Oriental
+182 Sarangani
+182 South Cotabato
+182 Kalinga
+182 Zamboanga
+182 Cebu
+182 Mandaue
+182 Lapu-Lapu
+182 Bacolod
+182 Iloilo
+182 Cotabato
+182 Davao
+182 General Santos
+182 Iligan
+182 Cagayan de Oro
+182 Butuan
+182 Puerto Princesa
+182 Ormoc
+182 Tacloban
+182 Naga
+182 Santiago
+182 Angeles
+182 Baguio
+182 Olongapo
+182 Dagupan
+182 Mandaluyong City
+182 Manila
+182 Navotas
+182 Caloocan
+182 Malabon
+182 Valenzuela
+182 Quezon City
+182 Marikina
+182 San Juan
+182 Pasig
+182 Makati
+182 Pasay
+182 Paranaque
+182 Las Pinas
+182 Muntinlupa
+182 Taguig
+182 Pateros
+182 Lucena
+183 Aimeliik
+183 Airai
+183 Angaur
+183 Hatobohei
+183 Kayangel
+183 Koror
+183 Melekeok
+183 Ngaraard
+183 Ngarchelong
+183 Ngardmau
+183 Ngatpang
+183 Ngchesar
+183 Ngeremlengui
+183 Ngiwal
+183 Peleliu
+183 Sonsorol
+184 Enga
+184 East Sepik
+184 Madang
+184 Sandaun
+184 Chimbu
+184 Eastern Highlands
+184 Gulf
+184 North Solomons
+184 Southern Highlands
+184 Western Highlands
+184 Western
+184 Central
+184 East New Britain
+184 Manus
+184 Milne Bay
+184 Morobe
+184 National Capital District
+184 New Ireland
+184 Northern
+184 West New Britain
+185 Warmian-Masurian
+185 Pomeranian
+185 Lower Silesian
+185 West Pomeranian
+185 Lubusz
+185 Greater Poland
+185 Kuyavian-Pomeranian
+185 Silesian
+185 Łódź
+185 Masovian
+185 Świętokrzyskie
+185 Podlachian
+185 Lublin
+185 Subcarpathian
+185 Opole
+185 Lesser Poland
+186 Puerto Rico
+187 Hwanghae-bukto
+187 Hwanghae-namdo
+187 P'yŏngyang
+187 Hamgyŏng-bukto
+187 Kangwŏn-do
+187 Chagang-do
+187 Hamgyŏng-namdo
+187 P'yŏngan-bukto
+187 P'yŏngan-namdo
+187 Ryanggang
+187 Rasŏn
+188 Setúbal
+188 Azores
+188 Madeira
+188 Aveiro
+188 Leiria
+188 Viana do Castelo
+188 Beja
+188 Évora
+188 Faro
+188 Lisboa
+188 Portalegre
+188 Santarém
+188 Braga
+188 Bragança
+188 Castelo Branco
+188 Coimbra
+188 Guarda
+188 Porto
+188 Viseu
+188 Vila Real
+189 Asunción
+189 Alto Paraguay
+189 Boquerón
+189 Concepción
+189 Cordillera
+189 Presidente Hayes
+189 San Pedro
+189 Central
+189 Guairá
+189 Misiones
+189 Ñeembucú
+189 Paraguarí
+189 Amambay
+189 Alto Paraná
+189 Caaguazú
+189 Caazapá
+189 Canindeyú
+189 Itapúa
+191 Windward Islands
+191 Leeward Islands
+191 Tuamotu-Gambier
+191 Austral Islands
+191 Marquesas Islands
+192 Ad Dawhah
+192 Ar Rayyān
+192 Al Wakrah
+192 Al Khawr
+192 Madinat ach Shamal
+192 Umm Salal
+192 Al Daayen
+193 Dolj
+193 Gorj
+193 Mehedinti
+193 Olt
+193 Teleorman
+193 Bucharest
+193 Calarasi
+193 Dâmbovita
+193 Giurgiu
+193 Ialomita
+193 Constanta
+193 Arad
+193 Bihor
+193 Caras-Severin
+193 Timis
+193 Botosani
+193 Alba
+193 Bistrita-Nasaud
+193 Cluj
+193 Hunedoara
+193 Maramures
+193 Mures
+193 Salaj
+193 Satu Mare
+193 Arges
+193 Sibiu
+193 Vâlcea
+193 Brasov
+193 Covasna
+193 Harghita
+193 Iasi
+193 Neamt
+193 Prahova
+193 Suceava
+193 Bacau
+193 Braila
+193 Buzau
+193 Galati
+193 Vaslui
+193 Vrancea
+193 Ilfov
+193 Tulcea
+194 Tomsk
+194 Adygey
+194 Karachay-Cherkess
+194 Ingush
+194 Kabardin-Balkar
+194 North Ossetia
+194 Stavropol'
+194 Chukchi Autonomous Okrug
+194 Kaliningrad
+194 Murmansk
+194 Novgorod
+194 Pskov
+194 Leningrad
+194 City of St. Petersburg
+194 Bryansk
+194 Smolensk
+194 Karelia
+194 Arkhangel'sk
+194 Ivanovo
+194 Kostroma
+194 Nizhegorod
+194 Tver'
+194 Vologda
+194 Yaroslavl'
+194 Kaluga
+194 Kursk
+194 Lipetsk
+194 Moskovskaya
+194 Moskva
+194 Orel
+194 Rostov
+194 Tula
+194 Volgograd
+194 Belgorod
+194 Krasnodar
+194 Mordovia
+194 Penza
+194 Ryazan'
+194 Tambov
+194 Vladimir
+194 Voronezh
+194 Bashkortostan
+194 Chelyabinsk
+194 Kurgan
+194 Nenets
+194 Yamal-Nenets
+194 Komi
+194 Kirov
+194 Mariy-El
+194 Sverdlovsk
+194 Udmurt
+194 Astrakhan'
+194 Chuvash
+194 Kalmyk
+194 Orenburg
+194 Samara
+194 Saratov
+194 Tatarstan
+194 Ul'yanovsk
+194 Khanty-Mansiy
+194 Omsk
+194 Tyumen'
+194 Altay
+194 Gorno-Altay
+194 Kemerovo
+194 Khakass
+194 Novosibirsk
+194 Chechnya
+194 Dagestan
+194 Irkutsk
+194 Krasnoyarsk
+194 Tuva
+194 Buryat
+194 Amur
+194 Chita
+194 Primor'ye
+194 Sakha (Yakutia)
+194 Yevrey
+194 Khabarovsk
+194 Maga Buryatdan
+194 Sakhalin
+194 Crimea
+194 Perm'
+194 Kamchatka
+194 Sevastopol
+195 Southern
+195 Western
+195 Eastern
+195 Northern
+195 Kigali City
+196 Western Sahara
+197 Najran
+197 Ar Riyad
+197 Ash Sharqiyah
+197 Al Madinah
+197 Al Quassim
+197 Ha'il
+197 Tabuk
+197 Al Hudud ash Shamaliyah
+197 Al Jawf
+197 Al Bahah
+197 `Asir
+197 Jizan
+197 Makkah
+199 Blue Nile
+199 Red Sea
+199 Southern Darfur
+199 Eastern Darfur
+199 Western Darfur
+199 Central Darfur
+199 Khartoum
+199 Gezira
+199 Gedarif
+199 River Nile
+199 Northern
+199 White Nile
+199 Sennar
+199 North Darfur
+199 South Kordufan
+199 North Kordufan
+199 Kassala
+200 Northern Bahr el Ghazal
+200 Lakes
+200 Western Equatoria
+200 Central Equatoria
+200 Upper Nile
+200 Jonglei
+200 Unity
+200 Warrap
+200 Western Bahr el Ghazal
+200 Eastern Equatoria
+201 Sédhiou
+201 Kédougou
+201 Kaffrine
+201 Saint-Louis
+201 Dakar
+201 Diourbel
+201 Fatick
+201 Kaolack
+201 Louga
+201 Matam
+201 Thiès
+201 Kolda
+201 Ziguinchor
+201 Tambacounda
+203 Central Singapore
+203 South West
+203 North West
+203 North East
+203 South East
+204 South Georgia and the South Sandwich Islands
+205 Ascension
+205 Saint Helena
+205 Tristan da Cunha
+206 Malaita
+206 Rennell and Bellona
+206 Central
+206 Guadalcanal
+206 Isabel
+206 Temotu
+206 Western
+206 Choiseul
+206 Makira
+206 Capital Territory (Honiara)
+207 Southern
+207 Western
+207 Northern
+207 Eastern
+208 Ahuachapán
+208 Cabañas
+208 Cuscatlán
+208 La Libertad
+208 La Paz
+208 Sonsonate
+208 San Salvador
+208 La Unión
+208 Morazán
+208 San Miguel
+208 San Vicente
+208 Usulután
+208 Chalatenango
+208 Santa Ana
+209 Borgo Maggiore
+209 San Marino
+209 Acquaviva
+209 Serravalle
+209 Domagnano
+209 Faetano
+209 Montegiardino
+209 Fiorentino
+209 Chiesanuova
+210 Somaliland
+211 Bari
+211 Bakool
+211 Bay
+211 Gedo
+211 Jubbada Dhexe
+211 Shabeellaha Hoose
+211 Banaadir
+211 Galguduud
+211 Hiiraan
+211 Shabeellaha Dhexe
+211 Mudug
+211 Nugaal
+211 Jubbada Hoose
+213 Saint-Pierre
+213 Miquelon-Langlade
+214 Južno-Backi
+214 Južno-Banatski
+214 Srednje-Banatski
+214 Pirotski
+214 Borski
+214 Zlatiborski
+214 Zapadno-Backi
+214 Severno-Backi
+214 Severno-Banatski
+214 Branicevski
+214 Sremski
+214 Moravicki
+214 Nišavski
+214 Podunavski
+214 Pomoravski
+214 Pomoravski
+214 Raški
+214 Toplicki
+214 Grad Beograd
+214 Kolubarski
+214 Macvanski
+214 Šumadijski
+214 Pcinjski
+214 Jablanicki
+214 Zajecarski
+215 São Tomé
+215 Príncipe
+216 Nickerie
+216 Brokopondo
+216 Marowijne
+216 Para
+216 Sipaliwini
+216 Commewijne
+216 Coronie
+216 Paramaribo
+216 Saramacca
+216 Wanica
+217 Bratislavský
+217 Banskobystrický
+217 Žilinský
+217 Nitriansky
+217 Trenciansky
+217 Trnavský
+217 Košický
+217 Prešov
+218 Velike Lašče
+218 Velenje
+218 Vitanje
+218 Vodice
+218 Vrhnika
+218 Vuzenica
+218 Zasavska
+218 Zrece
+218 Bled
+218 Bohinj
+218 Cerkno
+218 Gorenja vas-Poljane
+218 Idrija
+218 Kranj
+218 Kranjska Gora
+218 Naklo
+218 Radovljica
+218 Škofja Loka
+218 Tolmin
+218 Tržič
+218 Železniki
+218 Žiri
+218 Ajdovščina
+218 Bovec
+218 Brda
+218 Divaca
+218 Hrpelje-Kozina
+218 Izola
+218 Kanal
+218 Kobarid
+218 Komen
+218 Koper
+218 Miren-Kostanjevica
+218 Piran
+218 Sežana
+218 Vipava
+218 Beltinci
+218 Dornava
+218 Gorišnica
+218 Juršinci
+218 Kobilje
+218 Moravske Toplice
+218 Murska Sobota
+218 Odranci
+218 Ormož
+218 Sveti Jurij
+218 Turnišče
+218 Zavrc
+218 Šalovci
+218 Kuzma
+218 Cerkvenjak
+218 Benedikt
+218 Sveta Ana
+218 Hodoš
+218 Grad
+218 Destrnik
+218 Dobrova-Polhov Gradec
+218 Domžale
+218 Kamnik
+218 Kocevje
+218 Lenart
+218 Loška dolina
+218 Luce
+218 Majšperk
+218 Novo Mesto
+218 Bistrica ob Sotli
+218 Podvelka
+218 Preddvor
+218 Ptuj
+218 Ravne na Koroškem
+218 Ribnica
+218 Ruše
+218 Šentjur pri Celju
+218 Slovenska Bistrica
+218 Videm
+218 Vojnik
+218 Žalec
+218 Komenda
+218 Oplotnica
+218 Hajdina
+218 Miklavž na Dravskem polju
+218 Hoce-Slivnica
+218 Trnovska vas
+218 Žetale
+218 Podlehnik
+218 Prevalje
+218 Selnica ob Dravi
+218 Lovrenc na Pohorju
+218 Trzin
+218 Jezersko
+218 Žužemberk
+218 Dobrna
+218 Tabor
+218 Vransko
+218 Mirna Pec
+218 Prebold
+218 Polzela
+218 Kostel
+218 Braslovce
+218 Sodražica
+218 Dolenjske Toplice
+218 Horjul
+218 Solcava
+218 Dobje
+218 Dobrepolje
+218 Bloke
+218 Podcetrtek
+218 Maribor
+218 Ribnica na Pohorju
+218 Jesenice
+218 Žirovnica
+218 Nova Goriška
+218 Šempeter-Vrtojba
+218 Črenšovci
+218 Lendava
+218 Ljutomer
+218 Križevci
+218 Veržej
+218 Sveti Andraž v Slovenskih Goricah
+218 Razkrižje
+218 Velika Polana
+218 Dobrovnik
+218 Markovci
+218 Apace
+218 Šmartno in Litiji
+218 Cankova
+218 Gornja Radgona
+218 Gornji Petrovci
+218 Puconci
+218 Radenci
+218 Rogašovci
+218 Borovnica
+218 Brežice
+218 Krsko
+218 Brezovica
+218 Celje
+218 Cerklje na Gorenjskem
+218 Cerknica
+218 Črna na Koroškem
+218 Crnomelj
+218 Dol pri Ljubljani
+218 Dravograd
+218 Duplek
+218 Gornji Grad
+218 Grosuplje
+218 Hrastnik
+218 Trbovlje
+218 Ig
+218 Ilirska Bistrica
+218 Ivancna Gorica
+218 Kidricevo
+218 Kozje
+218 Krško
+218 Kungota
+218 Laško
+218 Litija
+218 Ljubljana
+218 Ljubno
+218 Logatec
+218 Loški Potok
+218 Lukovica
+218 Medvode
+218 Mengeš
+218 Metlika
+218 Mežica
+218 Mislinja
+218 Moravce
+218 Mozirje
+218 Muta
+218 Nazarje
+218 Pesnica
+218 Pivka
+218 Postojna
+218 Race-Fram
+218 Radece
+218 Radlje ob Dravi
+218 Rogaška Slatina
+218 Rogatec
+218 Semic
+218 Šenčur
+218 Šentilj
+218 Šentjernej
+218 Sevnica
+218 Škocjan
+218 Škofljica
+218 Slovenj Gradec
+218 Slovenske Konjice
+218 Šmarje pri Jelšah
+218 Šmartno ob Paki
+218 Šoštanj
+218 Starše
+218 Štore
+218 Trebnje
+219 Gävleborg
+219 Jönköping
+219 Kalmar
+219 Dalarna
+219 Kronoberg
+219 Orebro
+219 Östergötland
+219 Södermanland
+219 Västmanland
+219 Halland
+219 Värmland
+219 Jämtland
+219 Norrbotten
+219 Västernorrland
+219 Västerbotten
+219 Gotland
+219 Stockholm
+219 Uppsala
+219 Blekinge
+219 Västra Götaland
+219 Skåne
+220 Hhohho
+220 Lubombo
+220 Manzini
+220 Shiselweni
+221 Sint Maarten
+222 Outer Islands
+222 Anse aux Pins
+222 Anse Boileau
+222 Anse Etoile
+222 Au Cap
+222 Anse Royale
+222 Baie Lazare
+222 Baie Sainte Anne
+222 Beau Vallon
+222 Bel Air
+222 Bel Ombre
+222 Cascade
+222 Glacis
+222 Grand'Anse
+222 Grand'Anse Praslin
+222 La Digue and Inner Islands
+222 English River
+222 Mont Buxton
+222 Mont Fleuri
+222 Plaisance
+222 Pointe La Rue
+222 Port Glaud
+222 Saint Louis
+222 Takamaka
+222 Les Mamelles
+222 Roche Caïman
+223 Lattakia
+223 Tartus
+223 Ar Raqqah
+223 Aleppo
+223 Hamah
+223 Homs (Hims)
+223 Idlib
+223 Hasaka (Al Haksa)
+223 Dayr Az Zawr
+223 As Suwayda'
+223 Rif Dimashq
+223 Quneitra
+223 Dar`a
+223 Damascus
+223 UNDOF
+224 Middle Caicos
+224 North Caicos
+224 Providenciales and West Caicos
+224 South Caicos and East Caicos
+224 Grand Turk
+224 Salt Cay
+225 Hadjer-Lamis
+225 Kanem
+225 Lac
+225 Batha
+225 Wadi Fira
+225 Guéra
+225 Ouaddaï
+225 Logone Occidental
+225 Logone Oriental
+225 Mayo-Kebbi Est
+225 Tandjilé
+225 Mandoul
+225 Salamat
+225 Ville de N'Djamena
+225 Mayo-Kebbi Ouest
+225 Borkou
+225 Tibesti
+225 Ennedi
+225 Chari-Baguirmi
+225 Barh El Gazel
+225 Sila
+225 Moyen-Chari
+226 Plateaux
+226 Maritime
+226 Kara
+226 Centre
+226 Savanes
+227 Mae Hong Son
+227 Chumphon
+227 Nakhon Si Thammarat
+227 Phuket
+227 Phangnga
+227 Ranong
+227 Surat Thani
+227 Krabi
+227 Phatthalung
+227 Satun
+227 Songkhla
+227 Trang
+227 Yala
+227 Chiang Rai
+227 Chiang Mai
+227 Lampang
+227 Lamphun
+227 Nan
+227 Phayao
+227 Phrae
+227 Phitsanulok
+227 Sukhothai
+227 Uttaradit
+227 Kanchanaburi
+227 Kamphaeng Phet
+227 Phichit
+227 Phetchabun
+227 Suphan Buri
+227 Tak
+227 Uthai Thani
+227 Ang Thong
+227 Chai Nat
+227 Lop Buri
+227 Nakhon Nayok
+227 Prachin Buri
+227 Nakhon Sawan
+227 Phra Nakhon Si Ayutthaya
+227 Pathum Thani
+227 Sing Buri
+227 Saraburi
+227 Bangkok Metropolis
+227 Nonthaburi
+227 Nakhon Pathom
+227 Phetchaburi
+227 Prachuap Khiri Khan
+227 Ratchaburi
+227 Samut Prakan
+227 Samut Sakhon
+227 Samut Songkhram
+227 Si Sa Ket
+227 Ubon Ratchathani
+227 Amnat Charoen
+227 Yasothon
+227 Chon Buri
+227 Chachoengsao
+227 Chanthaburi
+227 Sa Kaeo
+227 Rayong
+227 Trat
+227 Buri Ram
+227 Chaiyaphum
+227 Khon Kaen
+227 Kalasin
+227 Maha Sarakham
+227 Nakhon Ratchasima
+227 Roi Et
+227 Surin
+227 Loei
+227 Nong Khai
+227 Sakon Nakhon
+227 Udon Thani
+227 Nong Bua Lam Phu
+227 Nakhon Phanom
+227 Mukdahan
+227 Narathiwat
+227 Pattani
+227 Bueng Kan
+228 Gorno-Badakhshan
+228 Khatlon
+228 Tadzhikistan Territories
+228 Leninabad
+228 Dushanbe
+229 Balkan
+229 Ahal
+229 Tashauz
+229 Chardzhou
+229 Mary
+230 Dili
+230 Liquica
+230 Ambeno
+230 Aileu
+230 Ainaro
+230 Baucau
+230 Bobonaro
+230 Cova Lima
+230 Ermera
+230 Manatuto
+230 Manufahi
+230 Viqueque
+230 Lautém
+231 Tongatapu
+231 Vava'u
+231 Niuas
+231 Ha'apai
+231 Eua
+232 Eastern Tobago
+232 Western Tobago
+232 Diego Martin
+232 Siparia
+232 Arima
+232 Sangre Grande
+232 Rio Claro-Mayaro
+232 San Juan-Laventille
+232 Princes Town
+232 Couva-Tabaquite-Talparo
+232 Penal-Debe
+232 Point Fortin
+232 Tunapuna/Piarco
+232 San Fernando
+232 Chaguanas
+232 Port of Spain
+233 Tozeur
+233 Manubah
+233 Béja
+233 Ben Arous (Tunis Sud)
+233 Bizerte
+233 Jendouba
+233 Nabeul
+233 Tunis
+233 Le Kef
+233 Kassérine
+233 Gabès
+233 Gafsa
+233 Sidi Bou Zid
+233 Sfax
+233 Siliana
+233 Mahdia
+233 Monastir
+233 Kairouan
+233 Sousse
+233 Zaghouan
+233 Médenine
+233 Kebili
+233 Tataouine
+234 Aydin
+234 Izmir
+234 Balikesir
+234 Çanakkale
+234 Edirne
+234 Kirklareli
+234 Tekirdag
+234 Bilecik
+234 Bursa
+234 Istanbul
+234 Kocaeli
+234 Sakarya
+234 Bolu
+234 Eskisehir
+234 Kastamonu
+234 Antalya
+234 Afyonkarahisar
+234 Burdur
+234 Denizli
+234 Isparta
+234 Kütahya
+234 Manisa
+234 Mugla
+234 Adiyaman
+234 Elazig
+234 K. Maras
+234 Malatya
+234 Mersin
+234 Kirsehir
+234 Kayseri
+234 Nevsehir
+234 Hatay
+234 Amasya
+234 Çorum
+234 Giresun
+234 Ordu
+234 Sinop
+234 Sivas
+234 Samsun
+234 Tokat
+234 Artvin
+234 Erzurum
+234 Erzincan
+234 Rize
+234 Trabzon
+234 Agri
+234 Bingöl
+234 Diyarbakir
+234 Mus
+234 Bitlis
+234 Ankara
+234 Çankiri
+234 Zinguldak
+234 Konya
+234 Karaman
+234 Usak
+234 Gaziantep
+234 Sanliurfa
+234 Adana
+234 Kinkkale
+234 Nigde
+234 Aksaray
+234 Yozgat
+234 Gümüshane
+234 Bayburt
+234 Kars
+234 Mardin
+234 Batman
+234 Siirt
+234 Sirnak
+234 Tunceli
+234 Hakkari
+234 Van
+234 Ardahan
+234 Iğdir
+234 Kilis
+234 Osmaniye
+234 Yalova
+234 Düzce
+234 Karabük
+234 Bartın
+235 Tuvalu
+236 Kaohsiung City
+236 Pingtung
+236 Tainan City
+236 Hsinchu City
+236 Hsinchu
+236 Yilan
+236 Keelung City
+236 Miaoli
+236 Taipei City
+236 New Taipei City
+236 Taoyuan
+236 Changhua
+236 Chiayi
+236 Chiayi City
+236 Hualien
+236 Nantou
+236 Taichung City
+236 Yunlin
+236 Taitung
+236 Penghu
+236 Kinmen
+237 Mbeya
+237 Rukwa
+237 Zanzibar South and Central
+237 Mwanza
+237 Shinyanga
+237 Tabora
+237 Kagera
+237 Kigoma
+237 Dar-Es-Salaam
+237 Morogoro
+237 Kaskazini-Pemba
+237 Kusini-Pemba
+237 Pwani
+237 Kaskazini-Unguja
+237 Zanzibar West
+237 Dodoma
+237 Iringa
+237 Lindi
+237 Mtwara
+237 Ruvuma
+237 Singida
+237 Arusha
+237 Manyara
+237 Kilimanjaro
+237 Mara
+237 Tanga
+237 Katavi
+237 Simiyu
+237 Geita
+237 Njombe
+238 Kalangala
+238 Jinja
+238 Kumi
+238 Kaberamaido
+238 Kayunga
+238 Iganga
+238 Kamuli
+238 Amolatar
+238 Kaliro
+238 Namutumba
+238 Soroti
+238 Mukono
+238 Pallisa
+238 Sembabule
+238 Mpigi
+238 Adjumani
+238 Arua
+238 Koboko
+238 Buliisa
+238 Nebbi
+238 Moyo
+238 Yumbe
+238 Maracha
+238 Kampala
+238 Kiboga
+238 Nakasongola
+238 Wakiso
+238 Luweero
+238 Mubende
+238 Mityana
+238 Nakaseke
+238 Kitgum
+238 Gulu
+238 Lira
+238 Dokolo
+238 Pader
+238 Masindi
+238 Oyam
+238 Bundibugyo
+238 Hoima
+238 Kabarole
+238 Kyenjojo
+238 Kibale
+238 Kapchorwa
+238 Bukwa
+238 Sironko
+238 Mbale
+238 Manafwa
+238 Bugiri
+238 Busia
+238 Butaleja
+238 Mayuge
+238 Tororo
+238 Katakwi
+238 Kotido
+238 Amuria
+238 Kaabong
+238 Abim
+238 Moroto
+238 Nakapiripirit
+238 Rakai
+238 Masaka
+238 Bushenyi
+238 Kasese
+238 Kamwenge
+238 Ibanda
+238 Isingiro
+238 Mbarara
+238 Ntungamo
+238 Rukungiri
+238 Mbarara
+238 Kabale
+238 Kisoro
+238 Kanungu
+238 Zombo
+238 Ngora
+238 Bukedea
+238 Luuka
+238 Buyende
+238 Budaka
+238 Kibuku
+238 Serere
+238 Buikwe
+238 Buvuma
+238 Butambala
+238 Gomba
+238 Amuru
+238 Kyankwanzi
+238 Lamwo
+238 Apac
+238 Kole
+238 Alebtong
+238 Otuke
+238 Agago
+238 Kiryandongo
+238 Ntoroko
+238 Kyegegwa
+238 Kween
+238 Bulambuli
+238 Namayingo
+238 Napak
+238 Amudat
+238 Lwengo
+238 Lyantonde
+238 Bukomansimbi
+238 Kalungu
+238 Rubirizi
+238 Mitooma
+238 Sheema
+238 Buhweju
+238 Nwoya
+238 Bududa
+239 Mykolayiv
+239 Chernihiv
+239 Rivne
+239 Chernivtsi
+239 Ivano-Frankivs'k
+239 Khmel'nyts'kyy
+239 L'viv
+239 Ternopil'
+239 Transcarpathia
+239 Volyn
+239 Cherkasy
+239 Kirovohrad
+239 Kiev
+239 Odessa
+239 Vinnytsya
+239 Zhytomyr
+239 Sumy
+239 Dnipropetrovs'k
+239 Donets'k
+239 Kharkiv
+239 Luhans'k
+239 Poltava
+239 Zaporizhzhya
+239 Kiev City
+239 Kherson
+240 Baker Island
+240 Howland Island
+240 Jarvis Island
+240 Johnston Atoll
+240 Midway Islands
+240 Navassa Island
+240 Palmyra Atoll
+240 Wake Atoll
+241 Salto
+241 Soriano
+241 Cerro Largo
+241 Durazno
+241 Rivera
+241 Tacuarembó
+241 Treinta y Tres
+241 Canelones
+241 Florida
+241 Lavalleja
+241 Maldonado
+241 Montevideo
+241 Rocha
+241 Colonia
+241 San José
+241 Artigas
+241 Flores
+241 Paysandú
+241 Río Negro
+242 Massachusetts
+242 Minnesota
+242 Montana
+242 North Dakota
+242 Hawaii
+242 Idaho
+242 Washington
+242 Arizona
+242 California
+242 Colorado
+242 Nevada
+242 New Mexico
+242 Oregon
+242 Utah
+242 Wyoming
+242 Arkansas
+242 Iowa
+242 Kansas
+242 Missouri
+242 Nebraska
+242 Oklahoma
+242 South Dakota
+242 Louisiana
+242 Texas
+242 Connecticut
+242 New Hampshire
+242 Rhode Island
+242 Vermont
+242 Alabama
+242 Florida
+242 Georgia
+242 Mississippi
+242 South Carolina
+242 Illinois
+242 Indiana
+242 Kentucky
+242 North Carolina
+242 Ohio
+242 Tennessee
+242 Virginia
+242 Wisconsin
+242 West Virginia
+242 Delaware
+242 District of Columbia
+242 Maryland
+242 New Jersey
+242 New York
+242 Pennsylvania
+242 Maine
+242 Michigan
+242 Alaska
+243 Guantanamo Bay USNB
+244 Bukhoro
+244 Khorezm
+244 Karakalpakstan
+244 Navoi
+244 Samarkand
+244 Kashkadarya
+244 Surkhandarya
+244 Andijon
+244 Ferghana
+244 Namangan
+244 Jizzakh
+244 Sirdaryo
+244 Tashkent
+244 Tashkent
+245 Vatican
+246 Charlotte
+246 Grenadines
+246 Saint Andrew
+246 Saint David
+246 Saint George
+246 Saint Patrick
+247 Falcón
+247 Apure
+247 Barinas
+247 Mérida
+247 Táchira
+247 Trujillo
+247 Zulia
+247 Cojedes
+247 Carabobo
+247 Lara
+247 Portuguesa
+247 Yaracuy
+247 Amazonas
+247 Bolívar
+247 Anzoátegui
+247 Aragua
+247 Vargas
+247 Distrito Capital
+247 Dependencias Federales
+247 Guárico
+247 Monagas
+247 Miranda
+247 Nueva Esparta
+247 Sucre
+247 Delta Amacuro
+248 British Virgin Islands
+249 Saint Thomas
+249 Saint John
+249 Saint Croix
+250 Quảng Ninh
+250 Tây Ninh
+250 Điện Biên
+250 Đông Bắc
+250 Thái Nguyên
+250 Lai Chau
+250 Lạng Sơn
+250 Son La
+250 Thanh Hóa
+250 Tuyên Quang
+250 Yên Bái
+250 Hòa Bình
+250 Hải Dương
+250 Hải Phòng
+250 Đồng Bằng Sông Hồng
+250 Ha Noi
+250 Bắc Ninh
+250 Vĩnh Phúc
+250 Ninh Bình
+250 Hà Nam
+250 Nam Định
+250 Phú Thọ
+250 Bắc Giang
+250 Thái Bình
+250 Ha Tinh
+250 Nghệ An
+250 Quảng Bình
+250 Đắk Lắk
+250 Gia Lai
+250 Khánh Hòa
+250 Lâm Đồng
+250 Ninh Thuận
+250 Phú Yên
+250 Bình Dương
+250 Tiền Giang
+250 Đắk Nông
+250 Bình Phước
+250 Bình Định
+250 Kon Tum
+250 Quàng Nam
+250 Quảng Ngãi
+250 Quảng Trị
+250 Thừa Thiên - Huế
+250 Đà Nẵng
+250 Bà Rịa - Vũng Tàu
+250 Bình Thuận
+250 Đông Nam Bộ
+250 An Giang
+250 Can Tho
+250 Ðong Tháp
+250 Hồ Chí Minh city
+250 Kiên Giang
+250 Long An
+250 Bến Tre
+250 Hau Giang
+250 Bạc Liêu
+250 Cà Mau
+250 Sóc Trăng
+250 Trà Vinh
+250 Vĩnh Long
+250 Cao Bằng
+250 Hà Giang
+250 Lào Cai
+251 Torba
+251 Sanma
+251 Tafea
+251 Malampa
+251 Penama
+251 Shefa
+190 West Bank
+252 Sigave
+252 `Uvea
+252 Alo
+253 Akrotiri
+254 Tuamasaga
+254 A'ana
+254 Aiga-i-le-Tai
+254 Atua
+254 Va'a-o-Fonoti
+254 Fa'asaleleaga
+254 Gaga'emauga
+254 Gaga'ifomauga
+254 Vaisigano
+254 Satupa'itea
+254 Palauli
+255 Sa`dah
+255 Al Hudaydah
+255 Al Mahwit
+255 Dhamar
+255 Hajjah
+255 Amran
+255 Ibb
+255 Lahij
+255 Ta`izz
+255 Al Mahrah
+255 Al Bayda'
+255 Al Dali'
+255 Al Jawf
+255 Shabwah
+255 Ma'rib
+255 Sana'a
+255 Hadramawt
+255 Amanat Al Asimah
+255 Raymah
+255 `Adan
+255 Abyan
+256 Northern Cape
+256 Western Cape
+256 North West
+256 Free State
+256 Gauteng
+256 Mpumalanga
+256 Limpopo
+256 KwaZulu-Natal
+256 Eastern Cape
+257 Luapula
+257 Northern
+257 Central
+257 Copperbelt
+257 Eastern
+257 Lusaka
+257 North-Western
+257 Southern
+257 Western
+257 Muchinga
+258 Mashonaland Central
+258 Harare
+258 Matabeleland North
+258 Midlands
+258 Mashonaland East
+258 Manicaland
+258 Matabeleland South
+258 Bulawayo
+258 Masvingo
+258 Mashonaland West
